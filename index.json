@@ -1,0 +1,5064 @@
+{
+ "section": "riyadiyyat",
+ "books": [
+  {
+   "title": "الجزء الأول من معجم أسامي مشايخ أبي علي الحداد - مخطوط الجزء الأول من معجم أسامي مشايخ أبي - أبو علي الحسن بن",
+   "author": "",
+   "type": "dictionary",
+   "bytes": 54706,
+   "path": "dictionary/الجزء الأول من معجم أسامي مشايخ أبي علي الحداد - مخطوط الجزء الأول من معجم أسامي مشايخ أبي - أبو علي الحسن بن.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب آثار العولمة في المصطلحات العربية المعاصرة رسالة علمية",
+   "author": "",
+   "type": "letters",
+   "bytes": 651227,
+   "path": "letters/كتاب آثار العولمة في المصطلحات العربية المعاصرة رسالة علمية.txt",
+   "source_catalog": "https://archive.org/details/0004pdf_202002",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الرسالة كاملة 13 7 2021",
+   "author": "",
+   "type": "letters",
+   "bytes": 435377,
+   "path": "letters/الرسالة كاملة 13 7 2021.txt",
+   "source_catalog": "https://archive.org/details/13-7-2021_202109",
+   "title_source": "catalog"
+  },
+  {
+   "title": "رسالة في رد الاعتراضات على كتاب الفصول - نجم الدين أحمد المعروف بابن المنفاخ",
+   "author": "",
+   "type": "letters",
+   "bytes": 203950,
+   "path": "letters/رسالة في رد الاعتراضات على كتاب الفصول - نجم الدين أحمد المعروف بابن المنفاخ.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رسالة في الطب والأحداث النفسانية - عبيد الله بن جبرائيل ابن بختيشوع",
+   "author": "",
+   "type": "letters",
+   "bytes": 94211,
+   "path": "letters/رسالة في الطب والأحداث النفسانية - عبيد الله بن جبرائيل ابن بختيشوع.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مقالة جالينوس في العادات - حبيش بن الحسن",
+   "author": "",
+   "type": "letters",
+   "bytes": 45573,
+   "path": "letters/مقالة جالينوس في العادات - حبيش بن الحسن.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مقالة على مقالة السابعة والثامنة من السماع الطبيعي لأرسطو - ابن رشد الحفيد",
+   "author": "",
+   "type": "letters",
+   "bytes": 43753,
+   "path": "letters/مقالة على مقالة السابعة والثامنة من السماع الطبيعي لأرسطو - ابن رشد الحفيد.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مقالة جالينوس في أجزاء الطب - اسحاق بن حنين",
+   "author": "",
+   "type": "letters",
+   "bytes": 41648,
+   "path": "letters/مقالة جالينوس في أجزاء الطب - اسحاق بن حنين.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مقال فراس الطرابلسي مجلة أفكار عدد 15 أفريل 2017",
+   "author": "فراس",
+   "type": "letters",
+   "bytes": 38107,
+   "path": "letters/مقال فراس الطرابلسي مجلة أفكار عدد 15 أفريل 2017.txt",
+   "source_catalog": "https://archive.org/details/152017_20170505",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب أبقراط في تدبير الأصحاء المقالة الثالثة من كتاب طبيعة الانسان في¶ تدبير الأصحاء - هنين بن اسحاق",
+   "author": "",
+   "type": "letters",
+   "bytes": 13886,
+   "path": "letters/كتاب أبقراط في تدبير الأصحاء المقالة الثالثة من كتاب طبيعة الانسان في¶ تدبير الأصحاء - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Al Muqtataf issue 14 Month 10 9 Year 1889 1890",
+   "author": "",
+   "type": "poetry",
+   "bytes": 2519906,
+   "path": "poetry/Al Muqtataf issue 14 Month 10 9 Year 1889 1890.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Al Muqtataf issue 12 Month 10 8 Year 1887 1888",
+   "author": "",
+   "type": "poetry",
+   "bytes": 2418331,
+   "path": "poetry/Al Muqtataf issue 12 Month 10 8 Year 1887 1888.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب 1000 لعبة تفكير",
+   "author": "",
+   "type": "poetry",
+   "bytes": 1012201,
+   "path": "poetry/كتاب 1000 لعبة تفكير.txt",
+   "source_catalog": "https://archive.org/details/1000000_201704",
+   "title_source": "catalog"
+  },
+  {
+   "title": "هذا كتاب كشف النقاب عن علم الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 755122,
+   "path": "poetry/هذا كتاب كشف النقاب عن علم الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تذكرة المهندسين وتبصرة الراغبين - tazkiratalmo",
+   "author": "",
+   "type": "poetry",
+   "bytes": 738104,
+   "path": "poetry/تذكرة المهندسين وتبصرة الراغبين - tazkiratalmo.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "هذا كتاب كشف النقاب عن علم الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 733495,
+   "path": "poetry/هذا كتاب كشف النقاب عن علم الحساب (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "معجم الرياضيات",
+   "author": "",
+   "type": "poetry",
+   "bytes": 714997,
+   "path": "poetry/معجم الرياضيات.txt",
+   "source_catalog": "https://archive.org/details/1_20210207_20210207",
+   "title_source": "catalog"
+  },
+  {
+   "title": "نظرية حساب التفاضل والتكامل",
+   "author": "",
+   "type": "poetry",
+   "bytes": 698338,
+   "path": "poetry/نظرية حساب التفاضل والتكامل.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الإمتحان تاريخ 1 ثانوي ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 569433,
+   "path": "poetry/الإمتحان تاريخ 1 ثانوي ترم 1.txt",
+   "source_catalog": "https://archive.org/details/1-1_20220831_20220831",
+   "title_source": "catalog"
+  },
+  {
+   "title": "المعاصر رياضيات بحتة 2 ثانوي علمي ترم 1 ذاكرولي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 546050,
+   "path": "poetry/المعاصر رياضيات بحتة 2 ثانوي علمي ترم 1 ذاكرولي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب رياضة الانفس فى تذكار المهندس",
+   "author": "",
+   "type": "poetry",
+   "bytes": 537457,
+   "path": "poetry/كتاب رياضة الانفس فى تذكار المهندس.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المعاصر رياضيات 1 ثانوي ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 530968,
+   "path": "poetry/المعاصر رياضيات 1 ثانوي ترم 1.txt",
+   "source_catalog": "https://archive.org/details/1-1_20220831_20220831_1046",
+   "title_source": "catalog"
+  },
+  {
+   "title": "Ḥaṭṭ al-niqāb ʻan wujūh aʻmāl al-ḥisāb. [حط النقاب عن وجوه اعمال الحساب]",
+   "author": "",
+   "type": "poetry",
+   "bytes": 528457,
+   "path": "poetry/Ḥaṭṭ al-niqāb ʻan wujūh aʻmāl al-ḥisāb. [حط النقاب عن وجوه اعمال الحساب].txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب الجبر الابتدائى",
+   "author": "",
+   "type": "poetry",
+   "bytes": 511880,
+   "path": "poetry/كتاب الجبر الابتدائى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب الجبر الابتدائى",
+   "author": "",
+   "type": "poetry",
+   "bytes": 500720,
+   "path": "poetry/كتاب الجبر الابتدائى (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "علوم اول م ف 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 486855,
+   "path": "poetry/علوم اول م ف 1.txt",
+   "source_catalog": "https://archive.org/details/1_20210328_20210328",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الحساب التجارى والمالى",
+   "author": "",
+   "type": "poetry",
+   "bytes": 486657,
+   "path": "poetry/كتاب الحساب التجارى والمالى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مقالات فى المحركات الكهربية د.فتحى عبدالقادر 1 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 485421,
+   "path": "poetry/مقالات فى المحركات الكهربية د.فتحى عبدالقادر 1 2.txt",
+   "source_catalog": "https://archive.org/details/1-2_20200702",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الحساب التجارى والمالى",
+   "author": "",
+   "type": "poetry",
+   "bytes": 479379,
+   "path": "poetry/كتاب الحساب التجارى والمالى (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة الفكر المعاصر - الأعداد من 1 الي 20",
+   "author": "",
+   "type": "poetry",
+   "bytes": 477252,
+   "path": "poetry/مجلة الفكر المعاصر - الأعداد من 1 الي 20.txt",
+   "source_catalog": "https://archive.org/details/1-1965_202108",
+   "title_source": "catalog"
+  },
+  {
+   "title": "أوراق البردى العربية بدار الكتب المصرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 449699,
+   "path": "poetry/أوراق البردى العربية بدار الكتب المصرية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "قول على قول حسين سعيد الكرمي",
+   "author": "ياسر الهادي حامد",
+   "type": "poetry",
+   "bytes": 440696,
+   "path": "poetry/قول على قول حسين سعيد الكرمي.txt",
+   "source_catalog": "https://archive.org/details/06_20200913_20200913_2236",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الكامل في الشطرنج",
+   "author": "",
+   "type": "poetry",
+   "bytes": 432099,
+   "path": "poetry/الكامل في الشطرنج.txt",
+   "source_catalog": "https://archive.org/details/01_20210901_20210901_1912",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مذكرة المهندس في فيزياء اولى ثانوي ترم اول 2 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 423677,
+   "path": "poetry/مذكرة المهندس في فيزياء اولى ثانوي ترم اول 2 2.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب حسابى التفاضل والتكامل",
+   "author": "",
+   "type": "poetry",
+   "bytes": 423384,
+   "path": "poetry/كتاب حسابى التفاضل والتكامل.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الكامل في الشطرنج 1",
+   "author": "عبدالرزاق",
+   "type": "poetry",
+   "bytes": 423023,
+   "path": "poetry/الكامل في الشطرنج 1.txt",
+   "source_catalog": "https://archive.org/details/1_20220323_20220323_1449",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مطول فى الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 422996,
+   "path": "poetry/مطول فى الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مطول فى الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 416249,
+   "path": "poetry/مطول فى الحساب (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب الروضة الزهرية فى الاصول الجبرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 413850,
+   "path": "poetry/كتاب الروضة الزهرية فى الاصول الجبرية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مطول فى الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 404348,
+   "path": "poetry/مطول فى الحساب (3).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب الروضة الزهرية فى الاصول الجبرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 403292,
+   "path": "poetry/كتاب الروضة الزهرية فى الاصول الجبرية (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب الروضة الزهرية فى الاصول الجبرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 403247,
+   "path": "poetry/كتاب الروضة الزهرية فى الاصول الجبرية (3).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مطول فى الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 399831,
+   "path": "poetry/مطول فى الحساب (4).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الروضة الزهرية في الأصول الجبرية 443",
+   "author": "",
+   "type": "poetry",
+   "bytes": 380800,
+   "path": "poetry/الروضة الزهرية في الأصول الجبرية 443.txt",
+   "source_catalog": "https://archive.org/details/0223pdf443",
+   "title_source": "catalog"
+  },
+  {
+   "title": "2020 الإحصاء و الاقتصاد الصف الثالث الثانوى وزارة التربية و التعليم مصر",
+   "author": "",
+   "type": "poetry",
+   "bytes": 376390,
+   "path": "poetry/2020 الإحصاء و الاقتصاد الصف الثالث الثانوى وزارة التربية و التعليم مصر.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الإمتحان تاريخ 1 ثانوي ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 375121,
+   "path": "poetry/الإمتحان تاريخ 1 ثانوي ترم 1 (2).txt",
+   "source_catalog": "https://archive.org/details/1-1_20220831_20220831",
+   "title_source": "catalog"
+  },
+  {
+   "title": "معجم الألفاظ العربية في اللغة التركية د. سهيل صابان & ابن شيخ ابراهيم حقي",
+   "author": "aghiras",
+   "type": "poetry",
+   "bytes": 358211,
+   "path": "poetry/معجم الألفاظ العربية في اللغة التركية د. سهيل صابان & ابن شيخ ابراهيم حقي.txt",
+   "source_catalog": "https://archive.org/details/1-2005_202011",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب معجم ألفاظ القرآن الكريم في علوم الحضارة",
+   "author": "",
+   "type": "poetry",
+   "bytes": 346092,
+   "path": "poetry/كتاب معجم ألفاظ القرآن الكريم في علوم الحضارة.txt",
+   "source_catalog": "https://archive.org/details/0912Pdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مراجعة ليلة الامتحان كيمياء 1 ث ترم 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 330582,
+   "path": "poetry/مراجعة ليلة الامتحان كيمياء 1 ث ترم 2.txt",
+   "source_catalog": "https://archive.org/details/1-2_20220413",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب القواعد الجليلة فى الاعمال الجبرية شامل برن رس الث",
+   "author": "",
+   "type": "poetry",
+   "bytes": 314947,
+   "path": "poetry/كتاب القواعد الجليلة فى الاعمال الجبرية شامل برن رس الث.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المعاصر رياضيات 1 اعدادي ترم 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 310626,
+   "path": "poetry/المعاصر رياضيات 1 اعدادي ترم 2.txt",
+   "source_catalog": "https://archive.org/details/1-2_20220220",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب القواعد الجليلة فى الاعمال الجبرية شامل برن رس الث",
+   "author": "",
+   "type": "poetry",
+   "bytes": 309717,
+   "path": "poetry/كتاب القواعد الجليلة فى الاعمال الجبرية شامل برن رس الث (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب القواعد الجليلة فى الاعمال الجبرية شامل برن رس الث",
+   "author": "",
+   "type": "poetry",
+   "bytes": 309672,
+   "path": "poetry/كتاب القواعد الجليلة فى الاعمال الجبرية شامل برن رس الث (3).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المنحة الزهرية فى الاعمال الجبرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 304717,
+   "path": "poetry/المنحة الزهرية فى الاعمال الجبرية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المنحة الزهرية فى الاعمال الجبرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 303905,
+   "path": "poetry/المنحة الزهرية فى الاعمال الجبرية (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المنحة الزهرية فى الاعمال الجبرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 301849,
+   "path": "poetry/المنحة الزهرية فى الاعمال الجبرية (3).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المنحة الزهرية فى الاعمال الجبرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 300758,
+   "path": "poetry/المنحة الزهرية فى الاعمال الجبرية (4).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الانوار العباسية فى اعمال الحفر والردم الاساسية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 298411,
+   "path": "poetry/الانوار العباسية فى اعمال الحفر والردم الاساسية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الطريق الى ال 100في الرياضيات تط",
+   "author": "",
+   "type": "poetry",
+   "bytes": 284544,
+   "path": "poetry/الطريق الى ال 100في الرياضيات تط.txt",
+   "source_catalog": "https://archive.org/details/100100_201612",
+   "title_source": "catalog"
+  },
+  {
+   "title": "sec 2019",
+   "author": "",
+   "type": "poetry",
+   "bytes": 276100,
+   "path": "poetry/sec 2019.txt",
+   "source_catalog": "https://archive.org/details/1sec2019",
+   "title_source": "catalog"
+  },
+  {
+   "title": "ستيب اهيد كونكت بلس 2 ابتدائي ترم 2 ذاكرولي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 267345,
+   "path": "poetry/ستيب اهيد كونكت بلس 2 ابتدائي ترم 2 ذاكرولي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رياضيات جبر 1. موقع الفريد في الفيزياء",
+   "author": "",
+   "type": "poetry",
+   "bytes": 244845,
+   "path": "poetry/رياضيات جبر 1. موقع الفريد في الفيزياء.txt",
+   "source_catalog": "https://archive.org/details/1.pdf_202109",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب تعلم الاكسل من الصفر حتى الإحتراف 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 244253,
+   "path": "poetry/كتاب تعلم الاكسل من الصفر حتى الإحتراف 1.txt",
+   "source_catalog": "https://archive.org/details/1_20250107_20250107_2351",
+   "title_source": "catalog"
+  },
+  {
+   "title": "قطر الندى لغة عربية 2 ابتدائي ترم 1 ذاكرولي 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 243313,
+   "path": "poetry/قطر الندى لغة عربية 2 ابتدائي ترم 1 ذاكرولي 2.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الطالب في الفيزياءء 2016 2017",
+   "author": "",
+   "type": "poetry",
+   "bytes": 234168,
+   "path": "poetry/الطالب في الفيزياءء 2016 2017.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رياضيات 1 اعدادي ترم 1 الماهر",
+   "author": "",
+   "type": "poetry",
+   "bytes": 225890,
+   "path": "poetry/رياضيات 1 اعدادي ترم 1 الماهر.txt",
+   "source_catalog": "https://archive.org/details/1-1_20210903_20210903_2259",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب القواعد الجليلة فى الاعمال الجبرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 218017,
+   "path": "poetry/كتاب القواعد الجليلة فى الاعمال الجبرية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رياضيات 1 اعدادي ترم 1 الماهر",
+   "author": "",
+   "type": "poetry",
+   "bytes": 217267,
+   "path": "poetry/رياضيات 1 اعدادي ترم 1 الماهر (2).txt",
+   "source_catalog": "https://archive.org/details/1-1_20210903_20210903",
+   "title_source": "catalog"
+  },
+  {
+   "title": "طفل وقوقع وقزح",
+   "author": "السيد حافظ",
+   "type": "poetry",
+   "bytes": 216722,
+   "path": "poetry/طفل وقوقع وقزح.txt",
+   "source_catalog": "https://archive.org/details/1_20251010_20251010_2059",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب القواعد الجليلة فى الاعمال الجبرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 215118,
+   "path": "poetry/كتاب القواعد الجليلة فى الاعمال الجبرية (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب القواعد الجليلة فى الاعمال الجبرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 215073,
+   "path": "poetry/كتاب القواعد الجليلة فى الاعمال الجبرية (3).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "جريدة مصر السينمائية 1938 1954",
+   "author": "",
+   "type": "poetry",
+   "bytes": 213715,
+   "path": "poetry/جريدة مصر السينمائية 1938 1954.txt",
+   "source_catalog": "https://archive.org/details/1938-1954",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الدرر البهية فى الاصول الحسابية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 211343,
+   "path": "poetry/كتاب الدرر البهية فى الاصول الحسابية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب النخبة الحسابية للمدارس العسكرية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 211244,
+   "path": "poetry/كتاب النخبة الحسابية للمدارس العسكرية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "بنديكت السادس عشر البابا الذي لا يعرف شيئا Z كتاب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 209802,
+   "path": "poetry/بنديكت السادس عشر البابا الذي لا يعرف شيئا Z كتاب.txt",
+   "source_catalog": "https://archive.org/details/0670ZPdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "اكثر من 100 امتحان 3 اعدادى ترم ثانى محلولة",
+   "author": "",
+   "type": "poetry",
+   "bytes": 203462,
+   "path": "poetry/اكثر من 100 امتحان 3 اعدادى ترم ثانى محلولة.txt",
+   "source_catalog": "https://archive.org/details/100-3_202406",
+   "title_source": "catalog"
+  },
+  {
+   "title": "book1 1330",
+   "author": "",
+   "type": "poetry",
+   "bytes": 200814,
+   "path": "poetry/book1 1330.txt",
+   "source_catalog": "https://archive.org/details/163book1_1330",
+   "title_source": "catalog"
+  },
+  {
+   "title": "امتحانات هندسة 1 ع ترم 1 ذاكرولي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 200728,
+   "path": "poetry/امتحانات هندسة 1 ع ترم 1 ذاكرولي.txt",
+   "source_catalog": "https://archive.org/details/1-1_20231212_20231212_1445",
+   "title_source": "catalog"
+  },
+  {
+   "title": "قاموس لغة الإشارة للأطفال وللمراهقين والبالغين الصم",
+   "author": "",
+   "type": "poetry",
+   "bytes": 200722,
+   "path": "poetry/قاموس لغة الإشارة للأطفال وللمراهقين والبالغين الصم.txt",
+   "source_catalog": "https://archive.org/details/02104072",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تقنية التحكم الإلى",
+   "author": "",
+   "type": "poetry",
+   "bytes": 199249,
+   "path": "poetry/تقنية التحكم الإلى.txt",
+   "source_catalog": "https://archive.org/details/17_20220314_202203",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مذكرات السنة 1 متوسط الجيل 02 من اعداد الأستاذ حمزة بصيغة البي دي أف",
+   "author": "",
+   "type": "poetry",
+   "bytes": 195937,
+   "path": "poetry/مذكرات السنة 1 متوسط الجيل 02 من اعداد الأستاذ حمزة بصيغة البي دي أف.txt",
+   "source_catalog": "https://archive.org/details/102_20191224_20191224_1528",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مذكرات السنة 1 متوسط الجيل 02 من اعداد الأستاذ لهميسي بصيغة البي دي أف",
+   "author": "",
+   "type": "poetry",
+   "bytes": 192093,
+   "path": "poetry/مذكرات السنة 1 متوسط الجيل 02 من اعداد الأستاذ لهميسي بصيغة البي دي أف.txt",
+   "source_catalog": "https://archive.org/details/102_20191224",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 188163,
+   "path": "poetry/كتاب الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة براهين - العدد الرابع",
+   "author": "",
+   "type": "poetry",
+   "bytes": 186461,
+   "path": "poetry/مجلة براهين - العدد الرابع.txt",
+   "source_catalog": "https://archive.org/details/02202020",
+   "title_source": "catalog"
+  },
+  {
+   "title": "‎⁨ 1الدقاق الجزأ الأول⁩",
+   "author": "",
+   "type": "poetry",
+   "bytes": 182375,
+   "path": "poetry/‎⁨ 1الدقاق الجزأ الأول⁩.txt",
+   "source_catalog": "https://archive.org/details/1_20230917_20230917_1244",
+   "title_source": "catalog"
+  },
+  {
+   "title": "امتحانات المعاصر هندسة 1 ع ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 171140,
+   "path": "poetry/امتحانات المعاصر هندسة 1 ع ترم 1.txt",
+   "source_catalog": "https://archive.org/details/1-1_20221215",
+   "title_source": "catalog"
+  },
+  {
+   "title": "رياضيات 2 ثانوي أدبي ترم 1 مذكرة 1 ذاكرولي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 156697,
+   "path": "poetry/رياضيات 2 ثانوي أدبي ترم 1 مذكرة 1 ذاكرولي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "قطر الندى لغة عربية 2 ابتدائي ترم 1 ذاكرولي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 155350,
+   "path": "poetry/قطر الندى لغة عربية 2 ابتدائي ترم 1 ذاكرولي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب النفحات العباسية فى المبادى الحسابية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 155339,
+   "path": "poetry/كتاب النفحات العباسية فى المبادى الحسابية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تحليل السلاسل الزمنية للمركبات الداخلة الى مكة المكرمة والخارجة منها خلال شهر رمضان 1420هـ كتاب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 148985,
+   "path": "poetry/تحليل السلاسل الزمنية للمركبات الداخلة الى مكة المكرمة والخارجة منها خلال شهر رمضان 1420هـ كتاب.txt",
+   "source_catalog": "https://archive.org/details/0321420",
+   "title_source": "catalog"
+  },
+  {
+   "title": "أحدث مجمع امتحانات ص 10 ( 2023) ف 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 147880,
+   "path": "poetry/أحدث مجمع امتحانات ص 10 ( 2023) ف 2.txt",
+   "source_catalog": "https://archive.org/details/10-2023-2",
+   "title_source": "catalog"
+  },
+  {
+   "title": "امتحانات هندسة 1 ع ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 145741,
+   "path": "poetry/امتحانات هندسة 1 ع ترم 1.txt",
+   "source_catalog": "https://archive.org/details/1-1_20220109_202201",
+   "title_source": "catalog"
+  },
+  {
+   "title": "امتحانات هندسة 1 ع ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 145461,
+   "path": "poetry/امتحانات هندسة 1 ع ترم 1 (2).txt",
+   "source_catalog": "https://archive.org/details/1-1_20220109_20220109",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الاضواء رياضيات 1 ابتدائي ترم 1 ذاكرولي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 143979,
+   "path": "poetry/الاضواء رياضيات 1 ابتدائي ترم 1 ذاكرولي.txt",
+   "source_catalog": "https://archive.org/details/1-1_20240731",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الصف الثالث الاعدادى للفصل الدراسى الاول 2019 2020 اعداد آمال مصطفى",
+   "author": "",
+   "type": "poetry",
+   "bytes": 139163,
+   "path": "poetry/الصف الثالث الاعدادى للفصل الدراسى الاول 2019 2020 اعداد آمال مصطفى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الأرجوزة في الطب - ابن سينا",
+   "author": "",
+   "type": "poetry",
+   "bytes": 138269,
+   "path": "poetry/الأرجوزة في الطب - ابن سينا.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "حمولة مياه النيل من المواد الصلبة العالقة بقلم جون بول عام 1939",
+   "author": "",
+   "type": "poetry",
+   "bytes": 132307,
+   "path": "poetry/حمولة مياه النيل من المواد الصلبة العالقة بقلم جون بول عام 1939.txt",
+   "source_catalog": "https://archive.org/details/1939_20200619",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 131868,
+   "path": "poetry/كتاب الحساب (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مذكرة الصف الثالث الاعدادى للفصل الدراسى الاول 2018 اسئلة محافظات",
+   "author": "",
+   "type": "poetry",
+   "bytes": 128385,
+   "path": "poetry/مذكرة الصف الثالث الاعدادى للفصل الدراسى الاول 2018 اسئلة محافظات.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المحاسبة المالية. الاصول العلمية والعملية 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 124246,
+   "path": "poetry/المحاسبة المالية. الاصول العلمية والعملية 1.txt",
+   "source_catalog": "https://archive.org/details/1_20220609_20220609",
+   "title_source": "catalog"
+  },
+  {
+   "title": "بكار حساب 2 ابتدائي ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 118252,
+   "path": "poetry/بكار حساب 2 ابتدائي ترم 1.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "حمولة مياه النيل من المواد الصلبة المذابة… بقلم ﭼون بول 1939",
+   "author": "",
+   "type": "poetry",
+   "bytes": 117548,
+   "path": "poetry/حمولة مياه النيل من المواد الصلبة المذابة… بقلم ﭼون بول 1939.txt",
+   "source_catalog": "https://archive.org/details/1-1939_20200626",
+   "title_source": "catalog"
+  },
+  {
+   "title": "G 6 Al. Adwaa October Guiding Models 2023",
+   "author": "",
+   "type": "poetry",
+   "bytes": 117141,
+   "path": "poetry/G 6 Al. Adwaa October Guiding Models 2023.txt",
+   "source_catalog": "https://archive.org/details/01.-g-6-al.-adwaa-october-guiding-models-2023",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مبادئ الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 116790,
+   "path": "poetry/مبادئ الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تعليق مختصر علي لامية ابن المهائم في الجبر والمقابلة",
+   "author": "",
+   "type": "poetry",
+   "bytes": 116136,
+   "path": "poetry/تعليق مختصر علي لامية ابن المهائم في الجبر والمقابلة.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة المسرح العدد 62",
+   "author": "",
+   "type": "poetry",
+   "bytes": 114973,
+   "path": "poetry/مجلة المسرح العدد 62.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مبادئ الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 114753,
+   "path": "poetry/مبادئ الحساب (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الرياضيات للصف الخامس الادبي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 114394,
+   "path": "poetry/الرياضيات للصف الخامس الادبي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الرياضيات ثاني ابتدائي الفصل الدراسي الاول 1442",
+   "author": "",
+   "type": "poetry",
+   "bytes": 111498,
+   "path": "poetry/الرياضيات ثاني ابتدائي الفصل الدراسي الاول 1442.txt",
+   "source_catalog": "https://archive.org/details/1442_20201015_20201015",
+   "title_source": "catalog"
+  },
+  {
+   "title": "حساب الطالب 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 107993,
+   "path": "poetry/حساب الطالب 1.txt",
+   "source_catalog": "https://archive.org/details/1_20201020_20201020_1852",
+   "title_source": "catalog"
+  },
+  {
+   "title": "سؤال هام عن الحمل والولادة غادة محمد سعيد",
+   "author": "100سؤال هام عن الحمل والولادة غادة محمد سعيد",
+   "type": "poetry",
+   "bytes": 107606,
+   "path": "poetry/سؤال هام عن الحمل والولادة غادة محمد سعيد.txt",
+   "source_catalog": "https://archive.org/details/100_20200711",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 106916,
+   "path": "poetry/كتاب الحساب (3).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "ألغاز ومسابقات ثقافات فكاهات معلومات قصص رائعة محمد عدنان غنام 01",
+   "author": "عبدالرزاق",
+   "type": "poetry",
+   "bytes": 106126,
+   "path": "poetry/ألغاز ومسابقات ثقافات فكاهات معلومات قصص رائعة محمد عدنان غنام 01.txt",
+   "source_catalog": "https://archive.org/details/01_20231029_20231029_2054",
+   "title_source": "catalog"
+  },
+  {
+   "title": "رجال البرقي- الطبقات‌ - ابو جعفر أحمد بن محمد البرقي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 103975,
+   "path": "poetry/رجال البرقي- الطبقات‌ - ابو جعفر أحمد بن محمد البرقي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "قواعد البيانات 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 103256,
+   "path": "poetry/قواعد البيانات 1.txt",
+   "source_catalog": "https://archive.org/details/1_20200215_20200215_0951",
+   "title_source": "catalog"
+  },
+  {
+   "title": "أرقام أكثر من 700 شيخ وداعية وقراء ومفسري رؤى ورقاة Z كتاب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 100044,
+   "path": "poetry/أرقام أكثر من 700 شيخ وداعية وقراء ومفسري رؤى ورقاة Z كتاب.txt",
+   "source_catalog": "https://archive.org/details/0049700ZPdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الروضة السندسية في الحسابات المثلثية",
+   "author": "إبراهيم الدسوقي؛ عطا حسن؛ السيد صالح",
+   "type": "poetry",
+   "bytes": 95758,
+   "path": "poetry/الروضة السندسية في الحسابات المثلثية.txt",
+   "source_catalog": "https://archive.org/details/AlRawdaAlSondosiaFeyAlHisabatAlMothalatheya",
+   "title_source": "catalog"
+  },
+  {
+   "title": "شرح طريقة استخدام برنامج كنترول أبي الحسن إصدار 11 لسنة 2023م",
+   "author": "",
+   "type": "poetry",
+   "bytes": 90951,
+   "path": "poetry/شرح طريقة استخدام برنامج كنترول أبي الحسن إصدار 11 لسنة 2023م.txt",
+   "source_catalog": "https://archive.org/details/11-2023_202212",
+   "title_source": "catalog"
+  },
+  {
+   "title": "برامج العالمية صخر 1988",
+   "author": "Alalamiah Software 1988",
+   "type": "poetry",
+   "bytes": 89788,
+   "path": "poetry/برامج العالمية صخر 1988.txt",
+   "source_catalog": "https://archive.org/details/1988_20241003_202410",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الفصول لأبقراط - هنين بن اسحاق",
+   "author": "",
+   "type": "poetry",
+   "bytes": 88534,
+   "path": "poetry/كتاب الفصول لأبقراط - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة افاق العلم العدد 13 لسنة 2007",
+   "author": "",
+   "type": "poetry",
+   "bytes": 86579,
+   "path": "poetry/مجلة افاق العلم العدد 13 لسنة 2007.txt",
+   "source_catalog": "https://archive.org/details/132007",
+   "title_source": "catalog"
+  },
+  {
+   "title": "Ṣināʻat al jabr wa al muqābalah - ldpd15264441",
+   "author": "",
+   "type": "poetry",
+   "bytes": 86470,
+   "path": "poetry/Ṣināʻat al jabr wa al muqābalah - ldpd15264441.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مذكرة رياضيات رابعة ابتدائى ترم ثانى الامتحان التعليمى ( 1)",
+   "author": "",
+   "type": "poetry",
+   "bytes": 85887,
+   "path": "poetry/مذكرة رياضيات رابعة ابتدائى ترم ثانى الامتحان التعليمى ( 1).txt",
+   "source_catalog": "https://archive.org/details/1_20200407_20200407_1948",
+   "title_source": "catalog"
+  },
+  {
+   "title": "روعة التماثل في الكيمياء",
+   "author": "",
+   "type": "poetry",
+   "bytes": 85391,
+   "path": "poetry/روعة التماثل في الكيمياء.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "علم المقذوفات الخارجي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 85321,
+   "path": "poetry/علم المقذوفات الخارجي.txt",
+   "source_catalog": "https://archive.org/details/101_20230112",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مجلة افاق العلم العدد 14 لسنة 2007",
+   "author": "",
+   "type": "poetry",
+   "bytes": 82722,
+   "path": "poetry/مجلة افاق العلم العدد 14 لسنة 2007.txt",
+   "source_catalog": "https://archive.org/details/142007",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مفتاح العربیة",
+   "author": "",
+   "type": "poetry",
+   "bytes": 78027,
+   "path": "poetry/مفتاح العربیة.txt",
+   "source_catalog": "https://archive.org/details/05-3.fasihan.ir",
+   "title_source": "catalog"
+  },
+  {
+   "title": "بكار حساب 1 ابتدائي ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 76029,
+   "path": "poetry/بكار حساب 1 ابتدائي ترم 1.txt",
+   "source_catalog": "https://archive.org/details/1-1_20201115",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب القلصادي في علم الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 74939,
+   "path": "poetry/كتاب القلصادي في علم الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مذكرة جبر 1 تانية اعدادى ترم اول الامتحان التعليمى",
+   "author": "",
+   "type": "poetry",
+   "bytes": 74002,
+   "path": "poetry/مذكرة جبر 1 تانية اعدادى ترم اول الامتحان التعليمى.txt",
+   "source_catalog": "https://archive.org/details/1_20200406",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جبر 1 اعدادي ترم 1 مذكرة 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 73178,
+   "path": "poetry/جبر 1 اعدادي ترم 1 مذكرة 2.txt",
+   "source_catalog": "https://archive.org/details/1-1-2_202009",
+   "title_source": "catalog"
+  },
+  {
+   "title": "رياضيات أول طالب ف 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 72496,
+   "path": "poetry/رياضيات أول طالب ف 1.txt",
+   "source_catalog": "https://archive.org/details/1_20220407_20220407_0230",
+   "title_source": "catalog"
+  },
+  {
+   "title": "امتحانات المعاصر هندسة 2 ع ترم 2 ذاكرولي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 71577,
+   "path": "poetry/امتحانات المعاصر هندسة 2 ع ترم 2 ذاكرولي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب اسعاف الطلاب ببيان مساحة السطوح وما تتوقف الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 70445,
+   "path": "poetry/كتاب اسعاف الطلاب ببيان مساحة السطوح وما تتوقف الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مذكرة حاسب آلي للصف الأول الإعدادي الترم الثاني 2017",
+   "author": "",
+   "type": "poetry",
+   "bytes": 69368,
+   "path": "poetry/مذكرة حاسب آلي للصف الأول الإعدادي الترم الثاني 2017.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "برنامج كلية روضة المعارف الوطنية لسنة 929 930",
+   "author": "",
+   "type": "poetry",
+   "bytes": 69144,
+   "path": "poetry/برنامج كلية روضة المعارف الوطنية لسنة 929 930.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "برنامج كلية روضة المعارف الوطنية لسنة 929 930",
+   "author": "",
+   "type": "poetry",
+   "bytes": 67450,
+   "path": "poetry/برنامج كلية روضة المعارف الوطنية لسنة 929 930 (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب اسعاف الطلاب ببيان مساحة السطوح وما تتوقف عل الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 65884,
+   "path": "poetry/كتاب اسعاف الطلاب ببيان مساحة السطوح وما تتوقف عل الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "امتحانات نهائية للصف السادس الترم الأول 2020 مستر أيمن جابر الأسيوطي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 59279,
+   "path": "poetry/امتحانات نهائية للصف السادس الترم الأول 2020 مستر أيمن جابر الأسيوطي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة النضال ههيا الثانوية مايو عام 1972 ميلادية",
+   "author": "السيد المعداوى",
+   "type": "poetry",
+   "bytes": 56540,
+   "path": "poetry/مجلة النضال ههيا الثانوية مايو عام 1972 ميلادية.txt",
+   "source_catalog": "https://archive.org/details/1972_20240918",
+   "title_source": "catalog"
+  },
+  {
+   "title": "امتحانات المعاصر هندسة 2 ع ترم 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 55646,
+   "path": "poetry/امتحانات المعاصر هندسة 2 ع ترم 2.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الإسلام والعلم Z كتاب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 54189,
+   "path": "poetry/الإسلام والعلم Z كتاب.txt",
+   "source_catalog": "https://archive.org/details/0191ZPdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مراجعة رياضيات 1 ع أكتوبر ذاكرولي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 53558,
+   "path": "poetry/مراجعة رياضيات 1 ع أكتوبر ذاكرولي.txt",
+   "source_catalog": "https://archive.org/details/1_20231024_20231024_1201",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مختصر علم الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 52512,
+   "path": "poetry/مختصر علم الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الأساليب الحديثة لتنمية الصادرات 1876",
+   "author": "",
+   "type": "poetry",
+   "bytes": 52504,
+   "path": "poetry/الأساليب الحديثة لتنمية الصادرات 1876.txt",
+   "source_catalog": "https://archive.org/details/0972pdf1876",
+   "title_source": "catalog"
+  },
+  {
+   "title": "alabraj-alarbeh-drw-ar PTIFF",
+   "author": "",
+   "type": "poetry",
+   "bytes": 51644,
+   "path": "poetry/alabraj-alarbeh-drw-ar PTIFF.txt",
+   "source_catalog": "https://archive.org/details/196alabraj-alarbeh-drw-ar_PTIFF",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب صيغة مصورة اطفال الحاسبه الالكترونيه كيف تعمل",
+   "author": "",
+   "type": "poetry",
+   "bytes": 51290,
+   "path": "poetry/كتاب صيغة مصورة اطفال الحاسبه الالكترونيه كيف تعمل.txt",
+   "source_catalog": "https://archive.org/details/0267....",
+   "title_source": "catalog"
+  },
+  {
+   "title": "سلسلة رفعة للرياضيات متعة - ملزمة أول متوسط الفصل الدراسي الثاني",
+   "author": "",
+   "type": "poetry",
+   "bytes": 51021,
+   "path": "poetry/سلسلة رفعة للرياضيات متعة - ملزمة أول متوسط الفصل الدراسي الثاني.txt",
+   "source_catalog": "https://archive.org/details/1st-intermediate-00005",
+   "title_source": "catalog"
+  },
+  {
+   "title": "سندباد رياضيات 1 ابتدائي ترم 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 50510,
+   "path": "poetry/سندباد رياضيات 1 ابتدائي ترم 2.txt",
+   "source_catalog": "https://archive.org/details/12_20200203_20200203_0911",
+   "title_source": "catalog"
+  },
+  {
+   "title": "نماذج امتحانات رياضيات الصف الرابع الابتدائى الترم الاول 2018",
+   "author": "",
+   "type": "poetry",
+   "bytes": 49836,
+   "path": "poetry/نماذج امتحانات رياضيات الصف الرابع الابتدائى الترم الاول 2018.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رساله جبر ومقابله",
+   "author": "",
+   "type": "poetry",
+   "bytes": 49550,
+   "path": "poetry/رساله جبر ومقابله.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رساله جبر ومقابله",
+   "author": "",
+   "type": "poetry",
+   "bytes": 49359,
+   "path": "poetry/رساله جبر ومقابله (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رساله جبر ومقابله",
+   "author": "",
+   "type": "poetry",
+   "bytes": 49080,
+   "path": "poetry/رساله جبر ومقابله (3).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رساله جبر ومقابله",
+   "author": "",
+   "type": "poetry",
+   "bytes": 48881,
+   "path": "poetry/رساله جبر ومقابله (4).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الارتباط والانحدار البسيط 1713",
+   "author": "",
+   "type": "poetry",
+   "bytes": 48261,
+   "path": "poetry/الارتباط والانحدار البسيط 1713.txt",
+   "source_catalog": "https://archive.org/details/0889pdf1713",
+   "title_source": "catalog"
+  },
+  {
+   "title": "أثر العرب في الحضارة Z كتاب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 45491,
+   "path": "poetry/أثر العرب في الحضارة Z كتاب.txt",
+   "source_catalog": "https://archive.org/details/0025ZPdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "اختبار 2 اللعلوم الفيزيائية بكالوريا الفصل 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 45291,
+   "path": "poetry/اختبار 2 اللعلوم الفيزيائية بكالوريا الفصل 2.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الاقتصاد القياسي 2222",
+   "author": "",
+   "type": "poetry",
+   "bytes": 42963,
+   "path": "poetry/الاقتصاد القياسي 2222.txt",
+   "source_catalog": "https://archive.org/details/1161pdf2222",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الباقة عربي 1 ابتدائي ترم 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 42114,
+   "path": "poetry/كتاب الباقة عربي 1 ابتدائي ترم 2.txt",
+   "source_catalog": "https://archive.org/details/12_20200203_20200203_1318",
+   "title_source": "catalog"
+  },
+  {
+   "title": "سندباد حساب 2 ابتدائي ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 41371,
+   "path": "poetry/سندباد حساب 2 ابتدائي ترم 1.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الاعداد لمباراة التفتيش 2018",
+   "author": "",
+   "type": "poetry",
+   "bytes": 40470,
+   "path": "poetry/الاعداد لمباراة التفتيش 2018.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كونكت كتاب الوزارة 1 ابتدائي ترم 1 ذاكرولي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 40210,
+   "path": "poetry/كونكت كتاب الوزارة 1 ابتدائي ترم 1 ذاكرولي.txt",
+   "source_catalog": "https://archive.org/details/1-1_20231007",
+   "title_source": "catalog"
+  },
+  {
+   "title": "سندباد باقة 2 ابتدائي ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 39299,
+   "path": "poetry/سندباد باقة 2 ابتدائي ترم 1.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رياض الالباب فى رياض الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 38261,
+   "path": "poetry/رياض الالباب فى رياض الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رياض الالباب فى رياض الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 37994,
+   "path": "poetry/رياض الالباب فى رياض الحساب (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة الضاد للغة العربية الأعداد الي 16",
+   "author": "",
+   "type": "poetry",
+   "bytes": 37225,
+   "path": "poetry/مجلة الضاد للغة العربية الأعداد الي 16.txt",
+   "source_catalog": "https://archive.org/details/16_20220226",
+   "title_source": "catalog"
+  },
+  {
+   "title": "رياض الالباب فى رياض الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 37100,
+   "path": "poetry/رياض الالباب فى رياض الحساب (3).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رياض الالباب فى رياض الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 36883,
+   "path": "poetry/رياض الالباب فى رياض الحساب (4).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "أبحاث زراعية وصناعية الثابت النسبي لتقدير قيم الجيل الثاني لهجن ثلاثية وزوجية للذرة الصفراء كتاب 114",
+   "author": "",
+   "type": "poetry",
+   "bytes": 36848,
+   "path": "poetry/أبحاث زراعية وصناعية الثابت النسبي لتقدير قيم الجيل الثاني لهجن ثلاثية وزوجية للذرة الصفراء كتاب 114.txt",
+   "source_catalog": "https://archive.org/details/118pdf114",
+   "title_source": "catalog"
+  },
+  {
+   "title": "اللمعة الماردينية في شرح الياسمينية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 36693,
+   "path": "poetry/اللمعة الماردينية في شرح الياسمينية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "قانون نمرة 23 لسنة 1916 خاص بتعديل نظام مدرسة ا ة 1957",
+   "author": "د.ن",
+   "type": "poetry",
+   "bytes": 36160,
+   "path": "poetry/قانون نمرة 23 لسنة 1916 خاص بتعديل نظام مدرسة ا ة 1957.txt",
+   "source_catalog": "https://archive.org/details/AAlexandrina-197429",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تحضير اول 17 درس من رياضيات الصف الرابع الترم الثاني",
+   "author": "",
+   "type": "poetry",
+   "bytes": 35941,
+   "path": "poetry/تحضير اول 17 درس من رياضيات الصف الرابع الترم الثاني.txt",
+   "source_catalog": "https://archive.org/details/17_20220226",
+   "title_source": "catalog"
+  },
+  {
+   "title": "قانون نمرة 23 لسنة 1916 خاص بتعديل نظام مدرسة ا ة 1957",
+   "author": "",
+   "type": "poetry",
+   "bytes": 35550,
+   "path": "poetry/قانون نمرة 23 لسنة 1916 خاص بتعديل نظام مدرسة ا ة 1957 (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "إلياذة الجزائر",
+   "author": "",
+   "type": "poetry",
+   "bytes": 34146,
+   "path": "poetry/إلياذة الجزائر.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "هو المعروف بخلاصة الحساب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 33598,
+   "path": "poetry/هو المعروف بخلاصة الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الباهر رياضيات 1 ابتدائي ترم 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 32404,
+   "path": "poetry/الباهر رياضيات 1 ابتدائي ترم 2.txt",
+   "source_catalog": "https://archive.org/details/1-2_20220208_20220208",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تحضير 2ع ترم 1 الكتروني",
+   "author": "",
+   "type": "poetry",
+   "bytes": 32152,
+   "path": "poetry/تحضير 2ع ترم 1 الكتروني.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "دوال",
+   "author": "",
+   "type": "poetry",
+   "bytes": 31727,
+   "path": "poetry/دوال.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "سلسلة عالم المعرفة من العدد 01 إلى العدد 482",
+   "author": "عبدالرزاق",
+   "type": "poetry",
+   "bytes": 31461,
+   "path": "poetry/سلسلة عالم المعرفة من العدد 01 إلى العدد 482.txt",
+   "source_catalog": "https://archive.org/details/01-482",
+   "title_source": "catalog"
+  },
+  {
+   "title": "ملف الفاقد التعليمي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 28906,
+   "path": "poetry/ملف الفاقد التعليمي.txt",
+   "source_catalog": "https://archive.org/details/1_20201111_20201111_1552",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تحضير اول 10 دروس رياضيات تالتة ابتدائي الترم الثاني",
+   "author": "",
+   "type": "poetry",
+   "bytes": 28055,
+   "path": "poetry/تحضير اول 10 دروس رياضيات تالتة ابتدائي الترم الثاني.txt",
+   "source_catalog": "https://archive.org/details/10_20210204_202102",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مواضيع المشاريع البحثية المقررة على سنوات النقل والشهادة الإعدادي‏",
+   "author": "",
+   "type": "poetry",
+   "bytes": 27622,
+   "path": "poetry/مواضيع المشاريع البحثية المقررة على سنوات النقل والشهادة الإعدادي‏.txt",
+   "source_catalog": "https://archive.org/details/1_20200409_20200409_1358",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تحضير اول 10دروس الصف الثالث الابتدائي الترم الاول 2021",
+   "author": "",
+   "type": "poetry",
+   "bytes": 27487,
+   "path": "poetry/تحضير اول 10دروس الصف الثالث الابتدائي الترم الاول 2021.txt",
+   "source_catalog": "https://archive.org/details/10-2021",
+   "title_source": "catalog"
+  },
+  {
+   "title": "نماذج اختبارات نهائية في مادة المهارات الرقمية صف أول متوسط الفصل الدراسي الثالث",
+   "author": "",
+   "type": "poetry",
+   "bytes": 27317,
+   "path": "poetry/نماذج اختبارات نهائية في مادة المهارات الرقمية صف أول متوسط الفصل الدراسي الثالث.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الانضمة السعودية صيغة وورد 0912 النظام الأساسي لجمعية الهلال الأحمر 1386هـ كتاب",
+   "author": "",
+   "type": "poetry",
+   "bytes": 26729,
+   "path": "poetry/الانضمة السعودية صيغة وورد 0912 النظام الأساسي لجمعية الهلال الأحمر 1386هـ كتاب.txt",
+   "source_catalog": "https://archive.org/details/09121386pdffile",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مذكرة رياضيات ترم ثاني 2017 صف رابع صفحة المدرس بوك",
+   "author": "",
+   "type": "poetry",
+   "bytes": 25431,
+   "path": "poetry/مذكرة رياضيات ترم ثاني 2017 صف رابع صفحة المدرس بوك.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب اكتشف كي جي 1 ترم 2",
+   "author": "Multi Ar KG1 T2",
+   "type": "poetry",
+   "bytes": 24044,
+   "path": "poetry/كتاب اكتشف كي جي 1 ترم 2.txt",
+   "source_catalog": "https://archive.org/details/12_20200204_20200204",
+   "title_source": "catalog"
+  },
+  {
+   "title": "المراجعه النهائية اول ث ف 2 2020",
+   "author": "",
+   "type": "poetry",
+   "bytes": 23463,
+   "path": "poetry/المراجعه النهائية اول ث ف 2 2020.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "منهج الهندسة 1ث ترم 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 22809,
+   "path": "poetry/منهج الهندسة 1ث ترم 2.txt",
+   "source_catalog": "https://archive.org/details/12_20200406",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مذكرة المصطفى رياضيات اولى ابتدائي ترم اول كاملة بدون حقوق او علامات مائية ( 1)",
+   "author": "",
+   "type": "poetry",
+   "bytes": 22309,
+   "path": "poetry/مذكرة المصطفى رياضيات اولى ابتدائي ترم اول كاملة بدون حقوق او علامات مائية ( 1).txt",
+   "source_catalog": "https://archive.org/details/1_20230725_20230725_1458",
+   "title_source": "catalog"
+  },
+  {
+   "title": "ملخص فيزياء 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 21868,
+   "path": "poetry/ملخص فيزياء 1.txt",
+   "source_catalog": "https://archive.org/details/1_20200911_20200911_1650",
+   "title_source": "catalog"
+  },
+  {
+   "title": "قطر الندى حساب 1 ابتدائي ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 21175,
+   "path": "poetry/قطر الندى حساب 1 ابتدائي ترم 1.txt",
+   "source_catalog": "https://archive.org/details/1-1_20200720_20200720",
+   "title_source": "catalog"
+  },
+  {
+   "title": "إدارة المشاريع 822",
+   "author": "",
+   "type": "poetry",
+   "bytes": 19927,
+   "path": "poetry/إدارة المشاريع 822.txt",
+   "source_catalog": "https://archive.org/details/0420pdf822",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب صيغة مصورة اطفال حياة عباقرة العلم اسحق نيوتن",
+   "author": "",
+   "type": "poetry",
+   "bytes": 18939,
+   "path": "poetry/كتاب صيغة مصورة اطفال حياة عباقرة العلم اسحق نيوتن.txt",
+   "source_catalog": "https://archive.org/details/0282....",
+   "title_source": "catalog"
+  },
+  {
+   "title": "رياضيات 1 ابتدائي ترم 1 مذكرة 4 ذاكرولي",
+   "author": "",
+   "type": "poetry",
+   "bytes": 18749,
+   "path": "poetry/رياضيات 1 ابتدائي ترم 1 مذكرة 4 ذاكرولي.txt",
+   "source_catalog": "https://archive.org/details/1-1-4_202408",
+   "title_source": "catalog"
+  },
+  {
+   "title": "منهج جبر ومثلثات 1 ث كامل",
+   "author": "",
+   "type": "poetry",
+   "bytes": 18692,
+   "path": "poetry/منهج جبر ومثلثات 1 ث كامل.txt",
+   "source_catalog": "https://archive.org/details/1_20200406_20200406_1020",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مراجعة ليلة الامتحان لتالتة اعدادي ترم تاني 2018",
+   "author": "",
+   "type": "poetry",
+   "bytes": 17864,
+   "path": "poetry/مراجعة ليلة الامتحان لتالتة اعدادي ترم تاني 2018.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "توزيع منهج الرياضيات 2014الثانوى",
+   "author": "",
+   "type": "poetry",
+   "bytes": 17061,
+   "path": "poetry/توزيع منهج الرياضيات 2014الثانوى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب صيغة مصورة اطفال حياة عباقرة العلم لافوازييه",
+   "author": "",
+   "type": "poetry",
+   "bytes": 16782,
+   "path": "poetry/كتاب صيغة مصورة اطفال حياة عباقرة العلم لافوازييه.txt",
+   "source_catalog": "https://archive.org/details/0285....",
+   "title_source": "catalog"
+  },
+  {
+   "title": "اعدادي امتحان مجمع",
+   "author": "",
+   "type": "poetry",
+   "bytes": 15699,
+   "path": "poetry/اعدادي امتحان مجمع.txt",
+   "source_catalog": "https://archive.org/details/1_20210222_202102",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب صيغة مصورة اطفال حياة عباقرة العلم توماس اديسون",
+   "author": "",
+   "type": "poetry",
+   "bytes": 15607,
+   "path": "poetry/كتاب صيغة مصورة اطفال حياة عباقرة العلم توماس اديسون.txt",
+   "source_catalog": "https://archive.org/details/0284....",
+   "title_source": "catalog"
+  },
+  {
+   "title": "اكتشف 1 ابتدائي ترم 2 فصل 6",
+   "author": "Multi Ar 1 T2",
+   "type": "poetry",
+   "bytes": 15239,
+   "path": "poetry/اكتشف 1 ابتدائي ترم 2 فصل 6.txt",
+   "source_catalog": "https://archive.org/details/126_20200226",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الباهر حساب 2 ابتدائي ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 15117,
+   "path": "poetry/الباهر حساب 2 ابتدائي ترم 1.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "نماذج امتحانات استرشادية 1 اعدادي ترم 2021",
+   "author": "سلسلة الطيب طيب التعليمية",
+   "type": "poetry",
+   "bytes": 15087,
+   "path": "poetry/نماذج امتحانات استرشادية 1 اعدادي ترم 2021.txt",
+   "source_catalog": "https://archive.org/details/1-2021_20210222",
+   "title_source": "catalog"
+  },
+  {
+   "title": "An GB GR A",
+   "author": "",
+   "type": "poetry",
+   "bytes": 14055,
+   "path": "poetry/An GB GR A.txt",
+   "source_catalog": "https://archive.org/details/04AnGBGRAElkafy.com",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب صيغة مصورة اطفال حياة عباقرة العلم ماري كوري",
+   "author": "",
+   "type": "poetry",
+   "bytes": 13902,
+   "path": "poetry/كتاب صيغة مصورة اطفال حياة عباقرة العلم ماري كوري.txt",
+   "source_catalog": "https://archive.org/details/0287....",
+   "title_source": "catalog"
+  },
+  {
+   "title": "An GR EN A",
+   "author": "",
+   "type": "poetry",
+   "bytes": 13826,
+   "path": "poetry/An GR EN A.txt",
+   "source_catalog": "https://archive.org/details/04AnGRENA",
+   "title_source": "catalog"
+  },
+  {
+   "title": "An GR AR FE A",
+   "author": "",
+   "type": "poetry",
+   "bytes": 13600,
+   "path": "poetry/An GR AR FE A.txt",
+   "source_catalog": "https://archive.org/details/04AnGRARFEA",
+   "title_source": "catalog"
+  },
+  {
+   "title": "An GR AR FE \\",
+   "author": "",
+   "type": "poetry",
+   "bytes": 13547,
+   "path": "poetry/An GR AR FE.txt",
+   "source_catalog": "https://archive.org/details/04AnGRARFEAElkafy.com",
+   "title_source": "catalog"
+  },
+  {
+   "title": "عقدي 1 فصل اول 2017",
+   "author": "",
+   "type": "poetry",
+   "bytes": 13421,
+   "path": "poetry/عقدي 1 فصل اول 2017.txt",
+   "source_catalog": "https://archive.org/details/112017_201705",
+   "title_source": "catalog"
+  },
+  {
+   "title": "اكتشف 1 ابتدائي ترم 2 فصل 5",
+   "author": "Multi Ar 1 T2",
+   "type": "poetry",
+   "bytes": 13063,
+   "path": "poetry/اكتشف 1 ابتدائي ترم 2 فصل 5.txt",
+   "source_catalog": "https://archive.org/details/125_20200226",
+   "title_source": "catalog"
+  },
+  {
+   "title": "التوزيع السنوي الاستثنائي للسنة 03 ابتدائي 2020",
+   "author": "",
+   "type": "poetry",
+   "bytes": 12745,
+   "path": "poetry/التوزيع السنوي الاستثنائي للسنة 03 ابتدائي 2020.txt",
+   "source_catalog": "https://archive.org/details/03-2020",
+   "title_source": "catalog"
+  },
+  {
+   "title": "sec Kemia 2 U 4 C 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 12595,
+   "path": "poetry/sec Kemia 2 U 4 C 2.txt",
+   "source_catalog": "https://archive.org/details/1secKemia2U4C2_201509",
+   "title_source": "catalog"
+  },
+  {
+   "title": "اسئلة الوزارة رياضيات فصل اول شتوية 2007 ( 1)",
+   "author": "",
+   "type": "poetry",
+   "bytes": 12335,
+   "path": "poetry/اسئلة الوزارة رياضيات فصل اول شتوية 2007 ( 1).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "قيمة العلم والعلماء",
+   "author": "علوم إسلامية الأولى ثانوي ج م ع ت 2021",
+   "type": "poetry",
+   "bytes": 11734,
+   "path": "poetry/قيمة العلم والعلماء.txt",
+   "source_catalog": "https://archive.org/details/01_20201107_20201107_2055",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مذكرة رياضيات كي جي 2 الترم الاول ( 1)",
+   "author": "",
+   "type": "poetry",
+   "bytes": 11279,
+   "path": "poetry/مذكرة رياضيات كي جي 2 الترم الاول ( 1).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الافضل رياضيات كي جي 2 ترم 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 11051,
+   "path": "poetry/الافضل رياضيات كي جي 2 ترم 1.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "التهيئة الارشادية للصف الاول ثانوي العام 1442",
+   "author": "",
+   "type": "poetry",
+   "bytes": 10532,
+   "path": "poetry/التهيئة الارشادية للصف الاول ثانوي العام 1442.txt",
+   "source_catalog": "https://archive.org/details/1442_20200930",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب صيغة مصورة اطفال حياة عباقرة العلم الكسندر غراهام بيل",
+   "author": "",
+   "type": "poetry",
+   "bytes": 10410,
+   "path": "poetry/كتاب صيغة مصورة اطفال حياة عباقرة العلم الكسندر غراهام بيل.txt",
+   "source_catalog": "https://archive.org/details/0283....",
+   "title_source": "catalog"
+  },
+  {
+   "title": "An GR AR A",
+   "author": "",
+   "type": "poetry",
+   "bytes": 10398,
+   "path": "poetry/An GR AR A.txt",
+   "source_catalog": "https://archive.org/details/04AnGRARA",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جبر وهندسة فراغية",
+   "author": "",
+   "type": "poetry",
+   "bytes": 10252,
+   "path": "poetry/جبر وهندسة فراغية.txt",
+   "source_catalog": "https://archive.org/details/04AnGR-WWW.Elkafy.com",
+   "title_source": "catalog"
+  },
+  {
+   "title": "Gathering from Ikhtiṣār lil-maqālāt min kitāb Uqlīdis",
+   "author": "Euclid",
+   "type": "poetry",
+   "bytes": 9537,
+   "path": "poetry/Gathering from Ikhtiṣār lil-maqālāt min kitāb Uqlīdis.txt",
+   "source_catalog": "https://archive.org/details/ljs460",
+   "title_source": "catalog"
+  },
+  {
+   "title": "Didactic poem on surveying and measurement of areas (taksīr)",
+   "author": "Ibn Luyūn al-Tujībī, Saʻd ibn Aḥmad, 1282 or 1283-1349 or 1350 ابن ليون التجيبي، سعد بن احمد،",
+   "type": "poetry",
+   "bytes": 9116,
+   "path": "poetry/Didactic poem on surveying and measurement of areas (taksīr).txt",
+   "source_catalog": "https://archive.org/details/ljs465",
+   "title_source": "catalog"
+  },
+  {
+   "title": "التوزيع السنوي الاستثنائي للسنة 01 ابتدائي 2020",
+   "author": "",
+   "type": "poetry",
+   "bytes": 7949,
+   "path": "poetry/التوزيع السنوي الاستثنائي للسنة 01 ابتدائي 2020.txt",
+   "source_catalog": "https://archive.org/details/01-2020",
+   "title_source": "catalog"
+  },
+  {
+   "title": "من قول القديس غريغوريس الثالوغس أسقف¶ نازينزو في الفضيلة على حروف ألفا فيطا الا كمالها، أع - (مترجم مجهول)",
+   "author": "",
+   "type": "poetry",
+   "bytes": 7909,
+   "path": "poetry/من قول القديس غريغوريس الثالوغس أسقف¶ نازينزو في الفضيلة على حروف ألفا فيطا الا كمالها، أع - (مترجم مجهول).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مقررات قسم الاقتصاد للعام الجامعي 2016م 2017",
+   "author": "",
+   "type": "poetry",
+   "bytes": 6830,
+   "path": "poetry/مقررات قسم الاقتصاد للعام الجامعي 2016م 2017.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تأسيس رياضيات مذكرة 1",
+   "author": "",
+   "type": "poetry",
+   "bytes": 6159,
+   "path": "poetry/تأسيس رياضيات مذكرة 1.txt",
+   "source_catalog": "https://archive.org/details/1_20200627_20200627_1927",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الرياضيات كي جي 1 ترم 2",
+   "author": "Reyadiat KG1 T2",
+   "type": "poetry",
+   "bytes": 6008,
+   "path": "poetry/كتاب الرياضيات كي جي 1 ترم 2.txt",
+   "source_catalog": "https://archive.org/details/12_20200204_202002",
+   "title_source": "catalog"
+  },
+  {
+   "title": "بيان 2016 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 5965,
+   "path": "poetry/بيان 2016 2.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "sec W 6nya Lelet 2",
+   "author": "",
+   "type": "poetry",
+   "bytes": 5912,
+   "path": "poetry/sec W 6nya Lelet 2.txt",
+   "source_catalog": "https://archive.org/details/1secW6nyaLelet2",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الروم في سياستهم وحضارتهم ودينهم وثقافتهم وصلاتهم بالعرب (1951)",
+   "author": "",
+   "type": "poetry",
+   "bytes": 5549,
+   "path": "poetry/الروم في سياستهم وحضارتهم ودينهم وثقافتهم وصلاتهم بالعرب (1951).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مقررات الاقتصاد للعام الجامعي 2016م 2017",
+   "author": "",
+   "type": "poetry",
+   "bytes": 5383,
+   "path": "poetry/مقررات الاقتصاد للعام الجامعي 2016م 2017.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تفسير القرآن العظيم المنسوب للإمام الطبراني تفسير القرآن العظيم المنسوب للإمام الطبراني - الطبراني",
+   "author": "",
+   "type": "prose",
+   "bytes": 6228898,
+   "path": "prose/تفسير القرآن العظيم المنسوب للإمام الطبراني تفسير القرآن العظيم المنسوب للإمام الطبراني - الطبراني.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تذكرة أولى الألباب - داءود بن عمر الأنطاكي",
+   "author": "",
+   "type": "prose",
+   "bytes": 3695046,
+   "path": "prose/تذكرة أولى الألباب - داءود بن عمر الأنطاكي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب المختارات في الطب - علي بن أحمد ابن هبل",
+   "author": "",
+   "type": "prose",
+   "bytes": 3487991,
+   "path": "prose/كتاب المختارات في الطب - علي بن أحمد ابن هبل.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المقتطف - المجلد التاسع عشر",
+   "author": "فارس نمر؛ يعقوب صروف",
+   "type": "prose",
+   "bytes": 3081527,
+   "path": "prose/المقتطف - المجلد التاسع عشر.txt",
+   "source_catalog": "https://archive.org/details/AlMuktataf19",
+   "title_source": "catalog"
+  },
+  {
+   "title": "المقتطف - المجلد التاسع عشر",
+   "author": "",
+   "type": "prose",
+   "bytes": 3056546,
+   "path": "prose/المقتطف - المجلد التاسع عشر (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شرح فصول أبقراط - يعقوب بن اسحاق ابن القف الكركي",
+   "author": "",
+   "type": "prose",
+   "bytes": 2966453,
+   "path": "prose/شرح فصول أبقراط - يعقوب بن اسحاق ابن القف الكركي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "التاريخ، المسمى، عجائب الاثار فى التراجم والاخبار",
+   "author": "\"الجبرتي، عبد الرحمن بن حسن\"",
+   "type": "prose",
+   "bytes": 2879306,
+   "path": "prose/التاريخ، المسمى، عجائب الاثار فى التراجم والاخبار.txt",
+   "source_catalog": "https://archive.org/details/AAlexandrina-145759",
+   "title_source": "catalog"
+  },
+  {
+   "title": "من مؤلفات محمد بن عبد الرحمن ابن زكري الفاسي - محمد بن عبد الرحمن ابن زكري الفاسي",
+   "author": "",
+   "type": "prose",
+   "bytes": 2676066,
+   "path": "prose/من مؤلفات محمد بن عبد الرحمن ابن زكري الفاسي - محمد بن عبد الرحمن ابن زكري الفاسي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "طبقات الزيدية الكبرى (القسم الثالث) - السيد العلامة إبراهيم بن القاسم بن الإمام المؤيد بالله، المتوفى سنة 1152",
+   "author": "",
+   "type": "prose",
+   "bytes": 2653248,
+   "path": "prose/طبقات الزيدية الكبرى (القسم الثالث) - السيد العلامة إبراهيم بن القاسم بن الإمام المؤيد بالله، المتوفى سنة 1152.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شرح ما بعد الطبيعة - ابن رشد الحفيد",
+   "author": "",
+   "type": "prose",
+   "bytes": 2646217,
+   "path": "prose/شرح ما بعد الطبيعة - ابن رشد الحفيد.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "طبقات الزيدية الجامع لما تفرق من علماء الأمة المحمدي",
+   "author": "",
+   "type": "prose",
+   "bytes": 2388675,
+   "path": "prose/طبقات الزيدية الجامع لما تفرق من علماء الأمة المحمدي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Al Muqtataf issue 11 Month 10 9 Year 1886 1887",
+   "author": "",
+   "type": "prose",
+   "bytes": 2273316,
+   "path": "prose/Al Muqtataf issue 11 Month 10 9 Year 1886 1887.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "جريدة الأستاذ الأعداد الكاملة 1892 و1893",
+   "author": "",
+   "type": "prose",
+   "bytes": 2154680,
+   "path": "prose/جريدة الأستاذ الأعداد الكاملة 1892 و1893.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الاضطرابات العقلية والسلوكية في التصنيف الدولي للأمراض نسخة رقم 11",
+   "author": "",
+   "type": "prose",
+   "bytes": 1966890,
+   "path": "prose/الاضطرابات العقلية والسلوكية في التصنيف الدولي للأمراض نسخة رقم 11.txt",
+   "source_catalog": "https://archive.org/details/11_20250422_20250422_1853",
+   "title_source": "catalog"
+  },
+  {
+   "title": "Tefsir Mamun kamil",
+   "author": "",
+   "type": "prose",
+   "bytes": 1887880,
+   "path": "prose/Tefsir Mamun kamil.txt",
+   "source_catalog": "https://archive.org/details/01TefsirMamun549",
+   "title_source": "catalog"
+  },
+  {
+   "title": "سيرة الرسول وتأسسي الدولة الإسلامية الجزء الرابع رفاعة رافع الطهطاوى",
+   "author": "هاشم ابراهيم",
+   "type": "prose",
+   "bytes": 1861021,
+   "path": "prose/سيرة الرسول وتأسسي الدولة الإسلامية الجزء الرابع رفاعة رافع الطهطاوى.txt",
+   "source_catalog": "https://archive.org/details/04_20241218_20241218",
+   "title_source": "catalog"
+  },
+  {
+   "title": "Al Muqtataf issue 69 Month 7 12 Year 1926",
+   "author": "",
+   "type": "prose",
+   "bytes": 1758489,
+   "path": "prose/Al Muqtataf issue 69 Month 7 12 Year 1926.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الأغذية والأدوية - الإسرائيلي",
+   "author": "",
+   "type": "prose",
+   "bytes": 1735041,
+   "path": "prose/الأغذية والأدوية - الإسرائيلي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "رياض النفوس في طبقات علماء القيروان و¶ افرقية وزهادهم ونساكهم وسير من أخبارهم و¶ فضائلهم و - أبو بكر المالكي",
+   "author": "",
+   "type": "prose",
+   "bytes": 1624773,
+   "path": "prose/رياض النفوس في طبقات علماء القيروان و¶ افرقية وزهادهم ونساكهم وسير من أخبارهم و¶ فضائلهم و - أبو بكر المالكي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الادب الاردى الاسلامى",
+   "author": "",
+   "type": "prose",
+   "bytes": 1448477,
+   "path": "prose/الادب الاردى الاسلامى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "التعليم في اليابان 1945 2008 دراسة تاريخية",
+   "author": "شوكت",
+   "type": "prose",
+   "bytes": 1364684,
+   "path": "prose/التعليم في اليابان 1945 2008 دراسة تاريخية.txt",
+   "source_catalog": "https://archive.org/details/1945-2008",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب المناظر - ابن الهيثم",
+   "author": "",
+   "type": "prose",
+   "bytes": 1359861,
+   "path": "prose/كتاب المناظر - ابن الهيثم.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "النهاية - الشيخ الطوسي",
+   "author": "",
+   "type": "prose",
+   "bytes": 1342816,
+   "path": "prose/النهاية - الشيخ الطوسي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Kitab Almwaqif",
+   "author": "Alqad’y Ed’d Ald~yn Aljurjany",
+   "type": "prose",
+   "bytes": 1268272,
+   "path": "prose/Kitab Almwaqif.txt",
+   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.362258",
+   "title_source": "catalog"
+  },
+  {
+   "title": "طيب السمر في أوقات السحر - أحمد بن محمد الكوكباني",
+   "author": "",
+   "type": "prose",
+   "bytes": 1265584,
+   "path": "prose/طيب السمر في أوقات السحر - أحمد بن محمد الكوكباني.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الكليات في الطب - ابن رشد الحفيد",
+   "author": "",
+   "type": "prose",
+   "bytes": 1244921,
+   "path": "prose/الكليات في الطب - ابن رشد الحفيد.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "العمدة في صناعة الجراحة - يعقوب بن اسحاق ابن القف الكركي",
+   "author": "",
+   "type": "prose",
+   "bytes": 1228322,
+   "path": "prose/العمدة في صناعة الجراحة - يعقوب بن اسحاق ابن القف الكركي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شرح جالينوس لفصول أبقراط بترجمة حنين بن إسحق - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 1170935,
+   "path": "prose/شرح جالينوس لفصول أبقراط بترجمة حنين بن إسحق - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة الدارة",
+   "author": "جروب مجلات قديمة -تلجرام",
+   "type": "prose",
+   "bytes": 1167430,
+   "path": "prose/مجلة الدارة.txt",
+   "source_catalog": "https://archive.org/details/173790",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مجلة العصور",
+   "author": "جروب مجلات قديمة -تلجرام",
+   "type": "prose",
+   "bytes": 1163054,
+   "path": "prose/مجلة العصور.txt",
+   "source_catalog": "https://archive.org/details/174286",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الصراع فى الوجود",
+   "author": "",
+   "type": "prose",
+   "bytes": 1162800,
+   "path": "prose/الصراع فى الوجود.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب الاعتماد في الأدوية المفردة - ابن الجزار",
+   "author": "",
+   "type": "prose",
+   "bytes": 1140022,
+   "path": "prose/كتاب الاعتماد في الأدوية المفردة - ابن الجزار.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب الإمام الشافعي واضع الأصول",
+   "author": "",
+   "type": "prose",
+   "bytes": 1122488,
+   "path": "prose/كتاب الإمام الشافعي واضع الأصول.txt",
+   "source_catalog": "https://archive.org/details/010045",
+   "title_source": "catalog"
+  },
+  {
+   "title": "دليل المعلم لغة عربية 1 ابتدائي ترم 2 موقع شيت جامد",
+   "author": "",
+   "type": "prose",
+   "bytes": 1089623,
+   "path": "prose/دليل المعلم لغة عربية 1 ابتدائي ترم 2 موقع شيت جامد.txt",
+   "source_catalog": "https://archive.org/details/1-2_20210202",
+   "title_source": "catalog"
+  },
+  {
+   "title": "بغية المحتاج - داءود بن عمر الأنطاكي",
+   "author": "",
+   "type": "prose",
+   "bytes": 1086291,
+   "path": "prose/بغية المحتاج - داءود بن عمر الأنطاكي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Kitab taherir usul-ul- euclidas",
+   "author": "Tusi, Nasiruddin Al",
+   "type": "prose",
+   "bytes": 1084573,
+   "path": "prose/Kitab taherir usul-ul- euclidas.txt",
+   "source_catalog": "https://archive.org/details/india.history.resource.74739",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تطور الإبداع والموهبة والنبوغ في الرياضيات بهاراث سريرامان",
+   "author": "",
+   "type": "prose",
+   "bytes": 1082054,
+   "path": "prose/تطور الإبداع والموهبة والنبوغ في الرياضيات بهاراث سريرامان.txt",
+   "source_catalog": "https://archive.org/details/11_20210923_20210923",
+   "title_source": "catalog"
+  },
+  {
+   "title": "دليل المعلم باقة عربي 1 ابتدائي ترم 2",
+   "author": "",
+   "type": "prose",
+   "bytes": 1077820,
+   "path": "prose/دليل المعلم باقة عربي 1 ابتدائي ترم 2.txt",
+   "source_catalog": "https://archive.org/details/12_20200203_20200203_1309",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الكون و الفساد و يتلوه كتاب فى ميليسوس و فى اكسينوفان و فى",
+   "author": "",
+   "type": "prose",
+   "bytes": 1069567,
+   "path": "prose/الكون و الفساد و يتلوه كتاب فى ميليسوس و فى اكسينوفان و فى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الكون و الفساد و يتلوه كتاب فى ميليسوس و فى اكسينوفان و فى",
+   "author": "",
+   "type": "prose",
+   "bytes": 1051661,
+   "path": "prose/الكون و الفساد و يتلوه كتاب فى ميليسوس و فى اكسينوفان و فى (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة الجامعة الإسلامية",
+   "author": "",
+   "type": "prose",
+   "bytes": 1048715,
+   "path": "prose/مجلة الجامعة الإسلامية.txt",
+   "source_catalog": "https://archive.org/details/022025085100Mgi",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الكتاب المنصوري في الطب - ابن زكريا الرازي",
+   "author": "",
+   "type": "prose",
+   "bytes": 1031531,
+   "path": "prose/الكتاب المنصوري في الطب - ابن زكريا الرازي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المعاصر رياضيات 2 اعدادي ترم 1 ذاكرولي",
+   "author": "",
+   "type": "prose",
+   "bytes": 1009895,
+   "path": "prose/المعاصر رياضيات 2 اعدادي ترم 1 ذاكرولي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Kitāb al mutawassiṭāt - ldpd14294924",
+   "author": "",
+   "type": "prose",
+   "bytes": 988179,
+   "path": "prose/Kitāb al mutawassiṭāt - ldpd14294924.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "معارج القدس فى مدارج معرفة النفس",
+   "author": "",
+   "type": "prose",
+   "bytes": 985682,
+   "path": "prose/معارج القدس فى مدارج معرفة النفس.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "دين اسلامي دليل المعلم 2 ابتدائي ترم 1",
+   "author": "",
+   "type": "prose",
+   "bytes": 982170,
+   "path": "prose/دين اسلامي دليل المعلم 2 ابتدائي ترم 1.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شاشة 1 المخ ذكر أم أنثى؟ عمرو شريف, نبيل كامل",
+   "author": "",
+   "type": "prose",
+   "bytes": 978699,
+   "path": "prose/شاشة 1 المخ ذكر أم أنثى؟ عمرو شريف, نبيل كامل.txt",
+   "source_catalog": "https://archive.org/details/1_20240808_20240808_2103",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الكافل -للطبري-(333 ) الكافل -للطبري",
+   "author": "",
+   "type": "prose",
+   "bytes": 961657,
+   "path": "prose/الكافل -للطبري-(333 ) الكافل -للطبري.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب أرسطوطاليس في معرفت طباع الحياوان - أسطاث",
+   "author": "",
+   "type": "prose",
+   "bytes": 920142,
+   "path": "prose/كتاب أرسطوطاليس في معرفت طباع الحياوان - أسطاث.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "اللغة العربية و التقانات الحديثة ج 1",
+   "author": "",
+   "type": "prose",
+   "bytes": 919919,
+   "path": "prose/اللغة العربية و التقانات الحديثة ج 1.txt",
+   "source_catalog": "https://archive.org/details/1_20220101_20220101_1737",
+   "title_source": "catalog"
+  },
+  {
+   "title": "دليل المعلم اكتشف كي جي 1 ترم 2",
+   "author": "Multi Ar KG1 T2",
+   "type": "prose",
+   "bytes": 913918,
+   "path": "prose/دليل المعلم اكتشف كي جي 1 ترم 2.txt",
+   "source_catalog": "https://archive.org/details/12_20200204_20200204_0206",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جوان فريمان ( 2014). سيكولوجية الموهبة. ترجمة سعيد حسني العزة. عمان، الأردن، دار",
+   "author": "",
+   "type": "prose",
+   "bytes": 896869,
+   "path": "prose/جوان فريمان ( 2014). سيكولوجية الموهبة. ترجمة سعيد حسني العزة. عمان، الأردن، دار.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Asatir Al Aoulain",
+   "author": "Mikhayil Afandi Abdullah Ghibrail Madarras",
+   "type": "prose",
+   "bytes": 894946,
+   "path": "prose/Asatir Al Aoulain.txt",
+   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.488516",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الإمام الشافعي لعبد العليم الجندي",
+   "author": "",
+   "type": "prose",
+   "bytes": 862940,
+   "path": "prose/كتاب الإمام الشافعي لعبد العليم الجندي.txt",
+   "source_catalog": "https://archive.org/details/010044",
+   "title_source": "catalog"
+  },
+  {
+   "title": "iqtisade3alami",
+   "author": "",
+   "type": "prose",
+   "bytes": 850311,
+   "path": "prose/iqtisade3alami.txt",
+   "source_catalog": "https://archive.org/details/101010_201312",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تطوير المناهج في ظل كوفيد 19 استشراف من قلب الجائحة",
+   "author": "",
+   "type": "prose",
+   "bytes": 850231,
+   "path": "prose/تطوير المناهج في ظل كوفيد 19 استشراف من قلب الجائحة.txt",
+   "source_catalog": "https://archive.org/details/19_20210810_20210810_2152",
+   "title_source": "catalog"
+  },
+  {
+   "title": "رياضيات دليل المعلم كي جي 1 ترم 1",
+   "author": "",
+   "type": "prose",
+   "bytes": 839478,
+   "path": "prose/رياضيات دليل المعلم كي جي 1 ترم 1.txt",
+   "source_catalog": "https://archive.org/details/1-1_20200715_20200715",
+   "title_source": "catalog"
+  },
+  {
+   "title": "اساطير الاولين",
+   "author": "",
+   "type": "prose",
+   "bytes": 827588,
+   "path": "prose/اساطير الاولين.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "اساطير الاولين",
+   "author": "",
+   "type": "prose",
+   "bytes": 827343,
+   "path": "prose/اساطير الاولين (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الاضواء علوم 1 اعدادي ترم 1 ذاكرولي",
+   "author": "",
+   "type": "prose",
+   "bytes": 824331,
+   "path": "prose/الاضواء علوم 1 اعدادي ترم 1 ذاكرولي.txt",
+   "source_catalog": "https://archive.org/details/1-1_20240903_20240903",
+   "title_source": "catalog"
+  },
+  {
+   "title": "دليل المعلم حساب 1 ابتدائي ترم 2",
+   "author": "",
+   "type": "prose",
+   "bytes": 820570,
+   "path": "prose/دليل المعلم حساب 1 ابتدائي ترم 2.txt",
+   "source_catalog": "https://archive.org/details/12_20200203_20200203_1232",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الروم في سياستهم وحضارتهم ودينهم وثقافتهم وصلاتهم بالعرب (1951) ج.1",
+   "author": "",
+   "type": "prose",
+   "bytes": 813582,
+   "path": "prose/الروم في سياستهم وحضارتهم ودينهم وثقافتهم وصلاتهم بالعرب (1951) ج.1.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شرح جالينوس ل كتاب أبقراط المسمى افيذيميا - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 812114,
+   "path": "prose/شرح جالينوس ل كتاب أبقراط المسمى افيذيميا - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المناقب - الموفق الخوارزمي",
+   "author": "",
+   "type": "prose",
+   "bytes": 797657,
+   "path": "prose/المناقب - الموفق الخوارزمي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "دروس في الجبر - الجزء الأول",
+   "author": "روجي غودمان Roger Godement",
+   "type": "prose",
+   "bytes": 790926,
+   "path": "prose/دروس في الجبر - الجزء الأول.txt",
+   "source_catalog": "https://archive.org/details/1-20240229",
+   "title_source": "catalog"
+  },
+  {
+   "title": "شرح فصول أبقراط للكيلاني - الكيلاني",
+   "author": "",
+   "type": "prose",
+   "bytes": 788715,
+   "path": "prose/شرح فصول أبقراط للكيلاني - الكيلاني.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "التفكير العلمي",
+   "author": "ياسر الهادي حامد",
+   "type": "prose",
+   "bytes": 785999,
+   "path": "prose/التفكير العلمي.txt",
+   "source_catalog": "https://archive.org/details/003_20201107",
+   "title_source": "catalog"
+  },
+  {
+   "title": "دليل مصر لعامى 1890 و1891",
+   "author": "",
+   "type": "prose",
+   "bytes": 778822,
+   "path": "prose/دليل مصر لعامى 1890 و1891.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "جامع التواريخ - تاريخ المغول",
+   "author": "",
+   "type": "prose",
+   "bytes": 761193,
+   "path": "prose/جامع التواريخ - تاريخ المغول.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شرح فصول أبقراط - أبو القاسم عبد الرحمن بن أبي صادق",
+   "author": "",
+   "type": "prose",
+   "bytes": 754035,
+   "path": "prose/شرح فصول أبقراط - أبو القاسم عبد الرحمن بن أبي صادق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شرح فصول أبقراط - عبد اللطيف البغدادي",
+   "author": "",
+   "type": "prose",
+   "bytes": 737741,
+   "path": "prose/شرح فصول أبقراط - عبد اللطيف البغدادي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب التقسيم والتشجير - ابن زكريا الرازي",
+   "author": "",
+   "type": "prose",
+   "bytes": 720922,
+   "path": "prose/كتاب التقسيم والتشجير - ابن زكريا الرازي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مشكلات طفل الروضة كريمان محمد بدير",
+   "author": "",
+   "type": "prose",
+   "bytes": 715809,
+   "path": "prose/مشكلات طفل الروضة كريمان محمد بدير.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "بنى 1 جامعة دمشق",
+   "author": "",
+   "type": "prose",
+   "bytes": 715665,
+   "path": "prose/بنى 1 جامعة دمشق.txt",
+   "source_catalog": "https://archive.org/details/1_20211017_20211017_2118",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الجبران 000",
+   "author": "",
+   "type": "prose",
+   "bytes": 697390,
+   "path": "prose/الجبران 000.txt",
+   "source_catalog": "https://archive.org/details/000_20231206",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب جالينوس في عمل التشريح - حبيش بن الحسن",
+   "author": "",
+   "type": "prose",
+   "bytes": 694198,
+   "path": "prose/كتاب جالينوس في عمل التشريح - حبيش بن الحسن.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة المجمع العلمى العربى",
+   "author": "",
+   "type": "prose",
+   "bytes": 687719,
+   "path": "prose/مجلة المجمع العلمى العربى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة المجمع العلمى العربى",
+   "author": "",
+   "type": "prose",
+   "bytes": 687670,
+   "path": "prose/مجلة المجمع العلمى العربى (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "book1 12930",
+   "author": "",
+   "type": "prose",
+   "bytes": 682497,
+   "path": "prose/book1 12930.txt",
+   "source_catalog": "https://archive.org/details/161book1_12930",
+   "title_source": "catalog"
+  },
+  {
+   "title": "رواية ارض الاله",
+   "author": "",
+   "type": "prose",
+   "bytes": 681157,
+   "path": "prose/رواية ارض الاله.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المخ وصعوبات التعلم رؤية في إطار علم النفس العصبي المعرفي سليمان عبد الواحد يوسف",
+   "author": "",
+   "type": "prose",
+   "bytes": 665107,
+   "path": "prose/المخ وصعوبات التعلم رؤية في إطار علم النفس العصبي المعرفي سليمان عبد الواحد يوسف.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب كشف رموز السر المصون فى تطبيق الهندسة على الفنون",
+   "author": "",
+   "type": "prose",
+   "bytes": 662980,
+   "path": "prose/كتاب كشف رموز السر المصون فى تطبيق الهندسة على الفنون.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "أضواء على تاريخ العلوم عند المسلمين P.d.f كتاب 185",
+   "author": "",
+   "type": "prose",
+   "bytes": 657777,
+   "path": "prose/أضواء على تاريخ العلوم عند المسلمين P.d.f كتاب 185.txt",
+   "source_catalog": "https://archive.org/details/0195p.d.f185",
+   "title_source": "catalog"
+  },
+  {
+   "title": "دلائل النبوة دلائل النبوة - المستغفري",
+   "author": "",
+   "type": "prose",
+   "bytes": 652208,
+   "path": "prose/دلائل النبوة دلائل النبوة - المستغفري.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "عالم المعرفة 126 نايف خرما و علي حجاج اللغات الأجنبية (تعليمها و تعلمها)ـ ( Baheeet مكتبة الباحث)",
+   "author": "",
+   "type": "prose",
+   "bytes": 649874,
+   "path": "prose/عالم المعرفة 126 نايف خرما و علي حجاج اللغات الأجنبية (تعليمها و تعلمها)ـ ( Baheeet مكتبة الباحث).txt",
+   "source_catalog": "https://archive.org/details/12612Baheeet",
+   "title_source": "catalog"
+  },
+  {
+   "title": "رجال عاشوا للعلم",
+   "author": "",
+   "type": "prose",
+   "bytes": 644199,
+   "path": "prose/رجال عاشوا للعلم.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "قانونا لا يقدر بثمن للنمو جون سى ماكسويل Ketaby .com",
+   "author": "",
+   "type": "prose",
+   "bytes": 643620,
+   "path": "prose/قانونا لا يقدر بثمن للنمو جون سى ماكسويل Ketaby .com.txt",
+   "source_catalog": "https://archive.org/details/15Ketabypdf.com",
+   "title_source": "catalog"
+  },
+  {
+   "title": "رجال عاشوا للعلم",
+   "author": "",
+   "type": "prose",
+   "bytes": 642697,
+   "path": "prose/رجال عاشوا للعلم (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شاشة 1 الفابريكة أحمد الملواني",
+   "author": "",
+   "type": "prose",
+   "bytes": 642597,
+   "path": "prose/شاشة 1 الفابريكة أحمد الملواني.txt",
+   "source_catalog": "https://archive.org/details/1_20241121_20241121_0707",
+   "title_source": "catalog"
+  },
+  {
+   "title": "Kitāb al milal wa al niḥal of religious and philosophical sects, Volume 2 - kitbalmilalw",
+   "author": "",
+   "type": "prose",
+   "bytes": 617136,
+   "path": "prose/Kitāb al milal wa al niḥal of religious and philosophical sects, Volume 2 - kitbalmilalw.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب إشارة اللغة ودلالة الكلام أبحاث نقدية موريس أبو ناضر",
+   "author": "",
+   "type": "prose",
+   "bytes": 610431,
+   "path": "prose/كتاب إشارة اللغة ودلالة الكلام أبحاث نقدية موريس أبو ناضر.txt",
+   "source_catalog": "https://archive.org/details/0416pdf_201912",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الخراج الخراج - المطبعة السلفية الخراج - أبو يوسف",
+   "author": "",
+   "type": "prose",
+   "bytes": 609697,
+   "path": "prose/الخراج الخراج - المطبعة السلفية الخراج - أبو يوسف.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تدريس الرياضيات للتلاميذ المعوقين",
+   "author": "",
+   "type": "prose",
+   "bytes": 606253,
+   "path": "prose/تدريس الرياضيات للتلاميذ المعوقين.txt",
+   "source_catalog": "https://archive.org/details/1_20200309_20200309_1802",
+   "title_source": "catalog"
+  },
+  {
+   "title": "book1 8302",
+   "author": "",
+   "type": "prose",
+   "bytes": 600443,
+   "path": "prose/book1 8302.txt",
+   "source_catalog": "https://archive.org/details/137book1_8302",
+   "title_source": "catalog"
+  },
+  {
+   "title": "إضاءة زوايا جديدة للتقنية العربية الإسلامية P.d.f كتاب 180",
+   "author": "",
+   "type": "prose",
+   "bytes": 600319,
+   "path": "prose/إضاءة زوايا جديدة للتقنية العربية الإسلامية P.d.f كتاب 180.txt",
+   "source_catalog": "https://archive.org/details/0190p.d.f180",
+   "title_source": "catalog"
+  },
+  {
+   "title": "ما بعد الطبيعة - عبد اللطيف البغدادي",
+   "author": "",
+   "type": "prose",
+   "bytes": 598794,
+   "path": "prose/ما بعد الطبيعة - عبد اللطيف البغدادي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شاشة 1 التعامل مع من لاتطيقهم",
+   "author": "",
+   "type": "prose",
+   "bytes": 585477,
+   "path": "prose/شاشة 1 التعامل مع من لاتطيقهم.txt",
+   "source_catalog": "https://archive.org/details/1_20231129_20231129_0730",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب 013 آل بيت النبي في مصر",
+   "author": "",
+   "type": "prose",
+   "bytes": 582547,
+   "path": "prose/كتاب 013 آل بيت النبي في مصر.txt",
+   "source_catalog": "https://archive.org/details/021Pdf013",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مجلة أوراق",
+   "author": "",
+   "type": "prose",
+   "bytes": 580344,
+   "path": "prose/مجلة أوراق.txt",
+   "source_catalog": "https://archive.org/details/15_20230822",
+   "title_source": "catalog"
+  },
+  {
+   "title": "سيكولوجية الاعاقة الجسمية و العقلية مع سبل العلاج و التاهيل",
+   "author": "",
+   "type": "prose",
+   "bytes": 578550,
+   "path": "prose/سيكولوجية الاعاقة الجسمية و العقلية مع سبل العلاج و التاهيل.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "بستان الأطباء وروضة الألباء - أسعد بن الياس ابن المطران",
+   "author": "",
+   "type": "prose",
+   "bytes": 558053,
+   "path": "prose/بستان الأطباء وروضة الألباء - أسعد بن الياس ابن المطران.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجموعة القرارات والمنشورات سنة 1916",
+   "author": "",
+   "type": "prose",
+   "bytes": 553693,
+   "path": "prose/مجموعة القرارات والمنشورات سنة 1916.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الخرائط الذهنية ومهارات التعلم طارق عبد الروؤف",
+   "author": "",
+   "type": "prose",
+   "bytes": 552550,
+   "path": "prose/الخرائط الذهنية ومهارات التعلم طارق عبد الروؤف.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب الحكام من عمرو بن العاص الى عبد الناصر",
+   "author": "",
+   "type": "prose",
+   "bytes": 550556,
+   "path": "prose/كتاب الحكام من عمرو بن العاص الى عبد الناصر.txt",
+   "source_catalog": "https://archive.org/details/010235_201802",
+   "title_source": "catalog"
+  },
+  {
+   "title": "ذكريات عن لينين لاقربائه 0",
+   "author": "",
+   "type": "prose",
+   "bytes": 550326,
+   "path": "prose/ذكريات عن لينين لاقربائه 0.txt",
+   "source_catalog": "https://archive.org/details/0_20240121_20240121_0158",
+   "title_source": "catalog"
+  },
+  {
+   "title": "البذل والبرطلة زمن سلاطين المماليك دراسة عن الرشوة P.d.f كتاب 432",
+   "author": "",
+   "type": "prose",
+   "bytes": 549857,
+   "path": "prose/البذل والبرطلة زمن سلاطين المماليك دراسة عن الرشوة P.d.f كتاب 432.txt",
+   "source_catalog": "https://archive.org/details/0465p.d.f432",
+   "title_source": "catalog"
+  },
+  {
+   "title": "شاشة 1 كيف تجذب الناس كالمغناطيس",
+   "author": "",
+   "type": "prose",
+   "bytes": 548837,
+   "path": "prose/شاشة 1 كيف تجذب الناس كالمغناطيس.txt",
+   "source_catalog": "https://archive.org/details/1_20231127_202311",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تعليم المعاقين بصريا اسسه، استراتيجياته، وسائله",
+   "author": "",
+   "type": "prose",
+   "bytes": 547514,
+   "path": "prose/تعليم المعاقين بصريا اسسه، استراتيجياته، وسائله.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجموعة القرارات والمنشورات سنة 1917",
+   "author": "",
+   "type": "prose",
+   "bytes": 541716,
+   "path": "prose/مجموعة القرارات والمنشورات سنة 1917.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب أدب الطبيب - اسحاق بن علي الرهاوي",
+   "author": "",
+   "type": "prose",
+   "bytes": 536276,
+   "path": "prose/كتاب أدب الطبيب - اسحاق بن علي الرهاوي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "التحفة السنية في تاريخ القسطنطينية ط 1887 P.d.f كتاب 520",
+   "author": "",
+   "type": "prose",
+   "bytes": 533363,
+   "path": "prose/التحفة السنية في تاريخ القسطنطينية ط 1887 P.d.f كتاب 520.txt",
+   "source_catalog": "https://archive.org/details/05651887p.d.f520",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مقاصد الفلاسفة",
+   "author": "",
+   "type": "prose",
+   "bytes": 527433,
+   "path": "prose/مقاصد الفلاسفة.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المجسطي - ثابت ابن قرة",
+   "author": "",
+   "type": "prose",
+   "bytes": 517825,
+   "path": "prose/المجسطي - ثابت ابن قرة.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "اقتصاديات الأعمال محمود الوادي إسماعيل يامي)",
+   "author": "",
+   "type": "prose",
+   "bytes": 511620,
+   "path": "prose/اقتصاديات الأعمال محمود الوادي إسماعيل يامي).txt",
+   "source_catalog": "https://archive.org/details/1_20210328_20210328_1455",
+   "title_source": "catalog"
+  },
+  {
+   "title": "شرح فصول أبقراط - ابن النفيس",
+   "author": "",
+   "type": "prose",
+   "bytes": 503655,
+   "path": "prose/شرح فصول أبقراط - ابن النفيس.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الاتجاهات الإعلامية الحديثة في الصحافة الدولية",
+   "author": "",
+   "type": "prose",
+   "bytes": 492317,
+   "path": "prose/الاتجاهات الإعلامية الحديثة في الصحافة الدولية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الذاكرة العاملة وصعوبات التعلم",
+   "author": "",
+   "type": "prose",
+   "bytes": 491294,
+   "path": "prose/الذاكرة العاملة وصعوبات التعلم.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "وثيقة المستويات المعيارية للرياضيات 2009",
+   "author": "",
+   "type": "prose",
+   "bytes": 490017,
+   "path": "prose/وثيقة المستويات المعيارية للرياضيات 2009.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Cemaluddin es-Siyyal â Dirasat fiât-tarihiâl-Ä°slami",
+   "author": "",
+   "type": "prose",
+   "bytes": 483165,
+   "path": "prose/Cemaluddin es-Siyyal â Dirasat fiât-tarihiâl-Ä°slami.txt",
+   "source_catalog": "https://archive.org/details/13-CemaluddinEs-siyyalDirasatFit-tarihil-slami",
+   "title_source": "catalog"
+  },
+  {
+   "title": "البنك اللاربوى فى الاسلام اطروحة للتعويض عن الربا، و ك فى",
+   "author": "",
+   "type": "prose",
+   "bytes": 478087,
+   "path": "prose/البنك اللاربوى فى الاسلام اطروحة للتعويض عن الربا، و ك فى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "صعوبات القراءة ماهيتها و تشخيصها",
+   "author": "",
+   "type": "prose",
+   "bytes": 475183,
+   "path": "prose/صعوبات القراءة ماهيتها و تشخيصها.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "السلسة العقدية السنوسية 5 أجزاء دار التقوى",
+   "author": "",
+   "type": "prose",
+   "bytes": 462926,
+   "path": "prose/السلسة العقدية السنوسية 5 أجزاء دار التقوى.txt",
+   "source_catalog": "https://archive.org/details/05_20210408_20210408",
+   "title_source": "catalog"
+  },
+  {
+   "title": "شاشة 1 ميديوكر فادي زويل",
+   "author": "",
+   "type": "prose",
+   "bytes": 452115,
+   "path": "prose/شاشة 1 ميديوكر فادي زويل.txt",
+   "source_catalog": "https://archive.org/details/1_20240807_20240807_1557",
+   "title_source": "catalog"
+  },
+  {
+   "title": "محددات السلوك التصويتي للناخب الشاب الأردني دراسة حالة الانتخابات البلدية ومجالس",
+   "author": "",
+   "type": "prose",
+   "bytes": 451595,
+   "path": "prose/محددات السلوك التصويتي للناخب الشاب الأردني دراسة حالة الانتخابات البلدية ومجالس.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "التربية في العصر القبطي لسليمان نسيم P.d.f كتاب 534",
+   "author": "",
+   "type": "prose",
+   "bytes": 447043,
+   "path": "prose/التربية في العصر القبطي لسليمان نسيم P.d.f كتاب 534.txt",
+   "source_catalog": "https://archive.org/details/0580p.d.f534",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تحفة الطلاب فى علم الحساب",
+   "author": "",
+   "type": "prose",
+   "bytes": 443826,
+   "path": "prose/تحفة الطلاب فى علم الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الاقتصاد في الاعتقـاد الغزالي ت موفق الجبر كتاب",
+   "author": "",
+   "type": "prose",
+   "bytes": 438013,
+   "path": "prose/الاقتصاد في الاعتقـاد الغزالي ت موفق الجبر كتاب.txt",
+   "source_catalog": "https://archive.org/details/0590Pdf_20180403",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب بحوث منهجية في علوم القران الكريم",
+   "author": "",
+   "type": "prose",
+   "bytes": 435810,
+   "path": "prose/كتاب بحوث منهجية في علوم القران الكريم.txt",
+   "source_catalog": "https://archive.org/details/0549Pdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الألسنية التوليدية والتحويلية وقواعد اللغة العربية النظرية الألسنية",
+   "author": "",
+   "type": "prose",
+   "bytes": 423413,
+   "path": "prose/كتاب الألسنية التوليدية والتحويلية وقواعد اللغة العربية النظرية الألسنية.txt",
+   "source_catalog": "https://archive.org/details/0731pdf_201912",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب تحقيق الوصول إلى شرح الفصول - أبو الهمم نور الدين علي المناوي",
+   "author": "",
+   "type": "prose",
+   "bytes": 422345,
+   "path": "prose/كتاب تحقيق الوصول إلى شرح الفصول - أبو الهمم نور الدين علي المناوي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Man Alagat Alfaransaavyah Ila Alagha Al Arabia",
+   "author": "Al Sayyed Abdallah",
+   "type": "prose",
+   "bytes": 421146,
+   "path": "prose/Man Alagat Alfaransaavyah Ila Alagha Al Arabia.txt",
+   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.488558",
+   "title_source": "catalog"
+  },
+  {
+   "title": "نصوص أفواه الزمن رواية ادواردو جاليانو",
+   "author": "",
+   "type": "prose",
+   "bytes": 415083,
+   "path": "prose/نصوص أفواه الزمن رواية ادواردو جاليانو.txt",
+   "source_catalog": "https://archive.org/details/1_20191115",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب التفسرة اى الاستدلال باحوال البول على المرض",
+   "author": "",
+   "type": "prose",
+   "bytes": 414847,
+   "path": "prose/كتاب التفسرة اى الاستدلال باحوال البول على المرض.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب جالينوس في عمل التشريح - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 410158,
+   "path": "prose/كتاب جالينوس في عمل التشريح - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Kitāb al-Ḥuṣūn al-Ḥamīdīyah li-muḥāfaẓat al-ʻaqāʼid al-Islāmīyah",
+   "author": "Jasr al-Ṭarābulusī, Ḥusayn ibn Muḥammad, 1845-1909",
+   "type": "prose",
+   "bytes": 403649,
+   "path": "prose/Kitāb al-Ḥuṣūn al-Ḥamīdīyah li-muḥāfaẓat al-ʻaqāʼid al-Islāmīyah.txt",
+   "source_catalog": "https://archive.org/details/kitabalhusunalha00jasr",
+   "title_source": "catalog"
+  },
+  {
+   "title": "شاشة 1 كيف تكسب الأصدقاء وتؤثر في الناس",
+   "author": "",
+   "type": "prose",
+   "bytes": 396587,
+   "path": "prose/شاشة 1 كيف تكسب الأصدقاء وتؤثر في الناس.txt",
+   "source_catalog": "https://archive.org/details/1_20231127_20231127_0225",
+   "title_source": "catalog"
+  },
+  {
+   "title": "علم نفس الذكاء العصف الذهني ( 1)",
+   "author": "",
+   "type": "prose",
+   "bytes": 395980,
+   "path": "prose/علم نفس الذكاء العصف الذهني ( 1).txt",
+   "source_catalog": "https://archive.org/details/1_20220305_20220305_0950",
+   "title_source": "catalog"
+  },
+  {
+   "title": "شرح العلامة طه بن مهنا الجبريني على أسماء أهل بدر 1604",
+   "author": "",
+   "type": "prose",
+   "bytes": 393811,
+   "path": "prose/شرح العلامة طه بن مهنا الجبريني على أسماء أهل بدر 1604.txt",
+   "source_catalog": "https://archive.org/details/0830pdf1604",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الحصون الحميدية لمحافظة العقائد الاسلامية",
+   "author": "",
+   "type": "prose",
+   "bytes": 383110,
+   "path": "prose/كتاب الحصون الحميدية لمحافظة العقائد الاسلامية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "أضواء على التبشير والمبشرين كتاب",
+   "author": "",
+   "type": "prose",
+   "bytes": 382964,
+   "path": "prose/أضواء على التبشير والمبشرين كتاب.txt",
+   "source_catalog": "https://archive.org/details/0189Pdf_201804",
+   "title_source": "catalog"
+  },
+  {
+   "title": "معارج القدس فى مدارج معرفة النفس",
+   "author": "",
+   "type": "prose",
+   "bytes": 382729,
+   "path": "prose/معارج القدس فى مدارج معرفة النفس (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الجبرتة والجبرتيون 0",
+   "author": "",
+   "type": "prose",
+   "bytes": 378801,
+   "path": "prose/الجبرتة والجبرتيون 0.txt",
+   "source_catalog": "https://archive.org/details/0_20240124_20240124_2101",
+   "title_source": "catalog"
+  },
+  {
+   "title": "لاب65لا",
+   "author": "",
+   "type": "prose",
+   "bytes": 372507,
+   "path": "prose/لاب65لا.txt",
+   "source_catalog": "https://archive.org/details/00_20240108_20240108_1700",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب في الماعدة وأمراضها ومداواتها - ابن الجزار",
+   "author": "",
+   "type": "prose",
+   "bytes": 364256,
+   "path": "prose/كتاب في الماعدة وأمراضها ومداواتها - ابن الجزار.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كفايت الأريب عن مشاورة الطبيب - أحمد بن محمد ابن الصائغ",
+   "author": "",
+   "type": "prose",
+   "bytes": 359753,
+   "path": "prose/كفايت الأريب عن مشاورة الطبيب - أحمد بن محمد ابن الصائغ.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مرشد الشباب للنجاة في يوم الحساب بديع الزمان سعيد النورسي",
+   "author": "",
+   "type": "prose",
+   "bytes": 359389,
+   "path": "prose/مرشد الشباب للنجاة في يوم الحساب بديع الزمان سعيد النورسي.txt",
+   "source_catalog": "https://archive.org/details/14_20221011",
+   "title_source": "catalog"
+  },
+  {
+   "title": "المستقبل الإسلامي",
+   "author": "مكتبة الهلال",
+   "type": "prose",
+   "bytes": 355976,
+   "path": "prose/المستقبل الإسلامي.txt",
+   "source_catalog": "https://archive.org/details/131_20250308",
+   "title_source": "catalog"
+  },
+  {
+   "title": "من لا يحضره الطبيب - ابن زكريا الرازي",
+   "author": "",
+   "type": "prose",
+   "bytes": 348531,
+   "path": "prose/من لا يحضره الطبيب - ابن زكريا الرازي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الإعجاز ثورة الإدارة العلمية والمعلوماتية Z كتاب",
+   "author": "",
+   "type": "prose",
+   "bytes": 344892,
+   "path": "prose/الإعجاز ثورة الإدارة العلمية والمعلوماتية Z كتاب.txt",
+   "source_catalog": "https://archive.org/details/0263ZPdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "فضل الإسلام على الحضارة الغربية مترجم طبعة أخرى Z كتاب",
+   "author": "",
+   "type": "prose",
+   "bytes": 337186,
+   "path": "prose/فضل الإسلام على الحضارة الغربية مترجم طبعة أخرى Z كتاب.txt",
+   "source_catalog": "https://archive.org/details/0946ZPdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "التصميمات الهيدروليكية لشبكات و خطوط أنابيب نقل البترول إعداد المهندس حسن وجدى",
+   "author": "",
+   "type": "prose",
+   "bytes": 328043,
+   "path": "prose/التصميمات الهيدروليكية لشبكات و خطوط أنابيب نقل البترول إعداد المهندس حسن وجدى.txt",
+   "source_catalog": "https://archive.org/details/001_20240411",
+   "title_source": "catalog"
+  },
+  {
+   "title": "استراتيجية في التعلم النشط",
+   "author": "",
+   "type": "prose",
+   "bytes": 326017,
+   "path": "prose/استراتيجية في التعلم النشط.txt",
+   "source_catalog": "https://archive.org/details/101_20191014",
+   "title_source": "catalog"
+  },
+  {
+   "title": "وجوه الحب السبعة",
+   "author": "",
+   "type": "prose",
+   "bytes": 324935,
+   "path": "prose/وجوه الحب السبعة.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الإعجاز إعجازات حديثة علمية ورقمية في القرآن Z كتاب",
+   "author": "",
+   "type": "prose",
+   "bytes": 321673,
+   "path": "prose/الإعجاز إعجازات حديثة علمية ورقمية في القرآن Z كتاب.txt",
+   "source_catalog": "https://archive.org/details/0237ZPdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "سلسلة الأعداد الخاصة للدكتور/ أحمد خالد توفيق - كاملة",
+   "author": "أحمد خالد توفيق",
+   "type": "prose",
+   "bytes": 312382,
+   "path": "prose/سلسلة الأعداد الخاصة للدكتور أحمد خالد توفيق - كاملة.txt",
+   "source_catalog": "https://archive.org/details/04_20240507_20240507",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مهاتما غاندي - MahatmaGhand",
+   "author": "",
+   "type": "prose",
+   "bytes": 311375,
+   "path": "prose/مهاتما غاندي - MahatmaGhand.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الانوار العباسية فى اعمال الحفر والردم الاساسية",
+   "author": "\"زكي، محمد\"",
+   "type": "prose",
+   "bytes": 309894,
+   "path": "prose/الانوار العباسية فى اعمال الحفر والردم الاساسية.txt",
+   "source_catalog": "https://archive.org/details/AAlexandrina-200921",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الدرر البهية فى الاصول الحسابية",
+   "author": "",
+   "type": "prose",
+   "bytes": 295883,
+   "path": "prose/كتاب الدرر البهية فى الاصول الحسابية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الارشاد الجامعى 0",
+   "author": "",
+   "type": "prose",
+   "bytes": 295511,
+   "path": "prose/الارشاد الجامعى 0.txt",
+   "source_catalog": "https://archive.org/details/0_20200318",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الدرر البهية فى الاصول الحسابية",
+   "author": "",
+   "type": "prose",
+   "bytes": 291320,
+   "path": "prose/كتاب الدرر البهية فى الاصول الحسابية (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "shiyat Muammad asanayn al-'Adaw",
+   "author": "",
+   "type": "prose",
+   "bytes": 291306,
+   "path": "prose/shiyat Muammad asanayn al-'Adaw.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب عمدة الفحول في شرح الفصول للسيواسي - السيواسي",
+   "author": "",
+   "type": "prose",
+   "bytes": 288800,
+   "path": "prose/كتاب عمدة الفحول في شرح الفصول للسيواسي - السيواسي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "بين الدين و العلم",
+   "author": "",
+   "type": "prose",
+   "bytes": 286331,
+   "path": "prose/بين الدين و العلم.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب أهل الكهف بين العدة والمدة",
+   "author": "",
+   "type": "prose",
+   "bytes": 276794,
+   "path": "prose/كتاب أهل الكهف بين العدة والمدة.txt",
+   "source_catalog": "https://archive.org/details/0061Pdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "عشرة النساء. عشرة النساء للإمام للنسائي - الطبعة الثالثة عشرة النساء - النسائي",
+   "author": "",
+   "type": "prose",
+   "bytes": 276107,
+   "path": "prose/عشرة النساء. عشرة النساء للإمام للنسائي - الطبعة الثالثة عشرة النساء - النسائي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الأبله والمنسية وياسمين رواية لـ الميلودي شغموم",
+   "author": "",
+   "type": "prose",
+   "bytes": 276086,
+   "path": "prose/الأبله والمنسية وياسمين رواية لـ الميلودي شغموم.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "جريدة المقتطف 20-5",
+   "author": "يعقوب صروف",
+   "type": "prose",
+   "bytes": 275957,
+   "path": "prose/جريدة المقتطف 20-5.txt",
+   "source_catalog": "https://archive.org/details/AlmuktatafMagazine_20-05",
+   "title_source": "catalog"
+  },
+  {
+   "title": "book1 12129",
+   "author": "",
+   "type": "prose",
+   "bytes": 274767,
+   "path": "prose/book1 12129.txt",
+   "source_catalog": "https://archive.org/details/105book1_12129",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جريدة المقتطف 20-5",
+   "author": "",
+   "type": "prose",
+   "bytes": 273919,
+   "path": "prose/جريدة المقتطف 20-5 (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "ف76عهتغ875",
+   "author": "",
+   "type": "prose",
+   "bytes": 271077,
+   "path": "prose/ف76عهتغ875.txt",
+   "source_catalog": "https://archive.org/details/0_20240426_20240426_1832",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب في أصول البحث ومناهجه",
+   "author": "",
+   "type": "prose",
+   "bytes": 270373,
+   "path": "prose/كتاب في أصول البحث ومناهجه.txt",
+   "source_catalog": "https://archive.org/details/00098pdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جريدة المقتطف 20-1",
+   "author": "يعقوب صروف",
+   "type": "prose",
+   "bytes": 262856,
+   "path": "prose/جريدة المقتطف 20-1.txt",
+   "source_catalog": "https://archive.org/details/AlmuktatafMagazine_20-01",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جريدة المقتطف 20-11",
+   "author": "يعقوب صروف",
+   "type": "prose",
+   "bytes": 261377,
+   "path": "prose/جريدة المقتطف 20-11.txt",
+   "source_catalog": "https://archive.org/details/AlmuktatafMagazine_20-11",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جريدة المقتطف 20-1",
+   "author": "",
+   "type": "prose",
+   "bytes": 260663,
+   "path": "prose/جريدة المقتطف 20-1 (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شرح فصول أبقراط - موسى بن ميمون",
+   "author": "",
+   "type": "prose",
+   "bytes": 260484,
+   "path": "prose/شرح فصول أبقراط - موسى بن ميمون.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "جريدة المقتطف 20-11",
+   "author": "",
+   "type": "prose",
+   "bytes": 259274,
+   "path": "prose/جريدة المقتطف 20-11 (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "حياتى - قصة فتى من الريف",
+   "author": "",
+   "type": "prose",
+   "bytes": 249690,
+   "path": "prose/حياتى - قصة فتى من الريف.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "سيكولوجية عسر القراءة",
+   "author": "",
+   "type": "prose",
+   "bytes": 249336,
+   "path": "prose/سيكولوجية عسر القراءة.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "حياتى - قصة فتى من الريف",
+   "author": "",
+   "type": "prose",
+   "bytes": 248899,
+   "path": "prose/حياتى - قصة فتى من الريف (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب المجالس في الطب - أحمد بن عيسى الهاشمي",
+   "author": "",
+   "type": "prose",
+   "bytes": 248616,
+   "path": "prose/كتاب المجالس في الطب - أحمد بن عيسى الهاشمي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "زيارات ليلية",
+   "author": "",
+   "type": "prose",
+   "bytes": 247487,
+   "path": "prose/زيارات ليلية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "جريدة المقتطف 16-2",
+   "author": "يعقوب صروف",
+   "type": "prose",
+   "bytes": 242583,
+   "path": "prose/جريدة المقتطف 16-2.txt",
+   "source_catalog": "https://archive.org/details/AlmuktatafMagazine_16-02",
+   "title_source": "catalog"
+  },
+  {
+   "title": "alflsfh-alaslameh-ala-ar PTIFF",
+   "author": "",
+   "type": "prose",
+   "bytes": 241305,
+   "path": "prose/alflsfh-alaslameh-ala-ar PTIFF.txt",
+   "source_catalog": "https://archive.org/details/118alflsfh-alaslameh-ala-ar_PTIFF",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جريدة المقتطف 16-2",
+   "author": "",
+   "type": "prose",
+   "bytes": 241217,
+   "path": "prose/جريدة المقتطف 16-2 (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "صناع الحضارة العلمية في الاسلام ج 1",
+   "author": "",
+   "type": "prose",
+   "bytes": 238959,
+   "path": "prose/صناع الحضارة العلمية في الاسلام ج 1.txt",
+   "source_catalog": "https://archive.org/details/1_20191110_20191110",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الجبرتي والغرب رؤية حضارية مقارنة مصطفى عبدالغني P.d.f كتاب 588",
+   "author": "",
+   "type": "prose",
+   "bytes": 229643,
+   "path": "prose/الجبرتي والغرب رؤية حضارية مقارنة مصطفى عبدالغني P.d.f كتاب 588.txt",
+   "source_catalog": "https://archive.org/details/0638p.d.f588",
+   "title_source": "catalog"
+  },
+  {
+   "title": "يب4ثيبس43234",
+   "author": "",
+   "type": "prose",
+   "bytes": 229636,
+   "path": "prose/يب4ثيبس43234.txt",
+   "source_catalog": "https://archive.org/details/0_20240215_20240215_1411",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جريدة المقتطف 17-10",
+   "author": "يعقوب صروف",
+   "type": "prose",
+   "bytes": 229431,
+   "path": "prose/جريدة المقتطف 17-10.txt",
+   "source_catalog": "https://archive.org/details/AlmuktatafMagazine_17-10",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جريدة المقتطف 17-10",
+   "author": "",
+   "type": "prose",
+   "bytes": 227961,
+   "path": "prose/جريدة المقتطف 17-10 (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الخلاف العقدي في باب القدر دراسة تحليلية نقدية لأصول القدرية والجبرية في أفعال العباد كتاب",
+   "author": "",
+   "type": "prose",
+   "bytes": 227697,
+   "path": "prose/الخلاف العقدي في باب القدر دراسة تحليلية نقدية لأصول القدرية والجبرية في أفعال العباد كتاب.txt",
+   "source_catalog": "https://archive.org/details/0912Pdf_20180405",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الإعجاز افاق الاعجاز الرقمي في القران الكريم Z كتاب",
+   "author": "",
+   "type": "prose",
+   "bytes": 226589,
+   "path": "prose/الإعجاز افاق الاعجاز الرقمي في القران الكريم Z كتاب.txt",
+   "source_catalog": "https://archive.org/details/0238ZPdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الاسلام و مفهوم الحرية لحورية الخطيب 0",
+   "author": "",
+   "type": "prose",
+   "bytes": 210963,
+   "path": "prose/الاسلام و مفهوم الحرية لحورية الخطيب 0.txt",
+   "source_catalog": "https://archive.org/details/0_20240121_20240121_0204",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جريدة المقتطف 16-12",
+   "author": "يعقوب صروف",
+   "type": "prose",
+   "bytes": 209927,
+   "path": "prose/جريدة المقتطف 16-12.txt",
+   "source_catalog": "https://archive.org/details/AlmuktatafMagazine_16-12",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جريدة المقتطف 16-12",
+   "author": "",
+   "type": "prose",
+   "bytes": 208679,
+   "path": "prose/جريدة المقتطف 16-12 (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "غفاف756",
+   "author": "",
+   "type": "prose",
+   "bytes": 208574,
+   "path": "prose/غفاف756.txt",
+   "source_catalog": "https://archive.org/details/0_20240331_20240331_2047",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تعليمات عن اعمال ادارة الخزينة العمومية بالمالية",
+   "author": "د.ن.]",
+   "type": "prose",
+   "bytes": 196500,
+   "path": "prose/تعليمات عن اعمال ادارة الخزينة العمومية بالمالية.txt",
+   "source_catalog": "https://archive.org/details/AAlexandrina-200987",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تلخيص شرح جالينوس لكتاب الفصول مع نكت من شرح الرازي - أبو سهل سعيد بن عبد العزيز النيلي",
+   "author": "",
+   "type": "prose",
+   "bytes": 193458,
+   "path": "prose/تلخيص شرح جالينوس لكتاب الفصول مع نكت من شرح الرازي - أبو سهل سعيد بن عبد العزيز النيلي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شاشة 1 رصاصة فى الظلام ألفريد هتشكوك",
+   "author": "",
+   "type": "prose",
+   "bytes": 189622,
+   "path": "prose/شاشة 1 رصاصة فى الظلام ألفريد هتشكوك.txt",
+   "source_catalog": "https://archive.org/details/1_20241202_20241202_0908",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الصناعة الصغيرة لجالينوس - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 184473,
+   "path": "prose/الصناعة الصغيرة لجالينوس - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تشريح العين وأشكالها ومداوات أعلالها - علي بن ابراهيم الكفر طابي",
+   "author": "",
+   "type": "prose",
+   "bytes": 183583,
+   "path": "prose/تشريح العين وأشكالها ومداوات أعلالها - علي بن ابراهيم الكفر طابي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مبادئ الهندسة (1854) - رفاعة الطهطاوي",
+   "author": "",
+   "type": "prose",
+   "bytes": 181640,
+   "path": "prose/مبادئ الهندسة (1854) - رفاعة الطهطاوي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "طب الفقراء والمساكين - ابن الجزار",
+   "author": "",
+   "type": "prose",
+   "bytes": 179409,
+   "path": "prose/طب الفقراء والمساكين - ابن الجزار.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الكتاب المختصر في الجبر والمقابلة 647",
+   "author": "",
+   "type": "prose",
+   "bytes": 179133,
+   "path": "prose/الكتاب المختصر في الجبر والمقابلة 647.txt",
+   "source_catalog": "https://archive.org/details/0328pdf647",
+   "title_source": "catalog"
+  },
+  {
+   "title": "من تاريخ الطب عند العرب",
+   "author": "",
+   "type": "prose",
+   "bytes": 179063,
+   "path": "prose/من تاريخ الطب عند العرب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "من تاريخ الطب عند العرب",
+   "author": "",
+   "type": "prose",
+   "bytes": 178517,
+   "path": "prose/من تاريخ الطب عند العرب (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "من تاريخ الطب عند العرب",
+   "author": "",
+   "type": "prose",
+   "bytes": 177621,
+   "path": "prose/من تاريخ الطب عند العرب (3).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "من تاريخ الطب عند العرب",
+   "author": "",
+   "type": "prose",
+   "bytes": 177099,
+   "path": "prose/من تاريخ الطب عند العرب (4).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "لغة انجليزية 1 اعدادي ترم 2 مذكرة 1 ذاكرولي",
+   "author": "",
+   "type": "prose",
+   "bytes": 173022,
+   "path": "prose/لغة انجليزية 1 اعدادي ترم 2 مذكرة 1 ذاكرولي.txt",
+   "source_catalog": "https://archive.org/details/1-2-1_202402",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الجزء الموجود من كتاب السنة للطبراني الجزء الموجود من كتاب السنة الجزء الموجود من كتاب الس - الطبراني",
+   "author": "",
+   "type": "prose",
+   "bytes": 170294,
+   "path": "prose/الجزء الموجود من كتاب السنة للطبراني الجزء الموجود من كتاب السنة الجزء الموجود من كتاب الس - الطبراني.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شلة الانس - مصطفي محمود",
+   "author": "",
+   "type": "prose",
+   "bytes": 169687,
+   "path": "prose/شلة الانس - مصطفي محمود.txt",
+   "source_catalog": "https://archive.org/details/00798_201808",
+   "title_source": "catalog"
+  },
+  {
+   "title": "حاوي المختصرات في العمل بربع المقنطرات خ",
+   "author": "",
+   "type": "prose",
+   "bytes": 165469,
+   "path": "prose/حاوي المختصرات في العمل بربع المقنطرات خ.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "سقلبثفقققثصغغ5454سلبي",
+   "author": "",
+   "type": "prose",
+   "bytes": 159371,
+   "path": "prose/سقلبثفقققثصغغ5454سلبي.txt",
+   "source_catalog": "https://archive.org/details/0_20240326_20240326_1927",
+   "title_source": "catalog"
+  },
+  {
+   "title": "هيأة العالم - ابن الهيثم",
+   "author": "",
+   "type": "prose",
+   "bytes": 156240,
+   "path": "prose/هيأة العالم - ابن الهيثم.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شاشة 1 مبسوطة يا مصر؟ أشرف توفيق",
+   "author": "",
+   "type": "prose",
+   "bytes": 154609,
+   "path": "prose/شاشة 1 مبسوطة يا مصر؟ أشرف توفيق.txt",
+   "source_catalog": "https://archive.org/details/1_20241123",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب جالينوس في أسطقسات على رأي أبوقراط - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 149328,
+   "path": "prose/كتاب جالينوس في أسطقسات على رأي أبوقراط - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "نجوم الليل الطالعة على غرر الخيل - أحمد بن محمد الكوكباني",
+   "author": "",
+   "type": "prose",
+   "bytes": 149072,
+   "path": "prose/نجوم الليل الطالعة على غرر الخيل - أحمد بن محمد الكوكباني.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الفيلسوف المسلم رينيه جينو ، او، عبد الواحد يحى",
+   "author": "",
+   "type": "prose",
+   "bytes": 147062,
+   "path": "prose/الفيلسوف المسلم رينيه جينو ، او، عبد الواحد يحى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "العادل المفترض في مداواة الكسر - حبيش بن الحسن",
+   "author": "",
+   "type": "prose",
+   "bytes": 146134,
+   "path": "prose/العادل المفترض في مداواة الكسر - حبيش بن الحسن.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الفيلسوف المسلم رينيه جينو ، او، عبد الواحد يحى",
+   "author": "",
+   "type": "prose",
+   "bytes": 146109,
+   "path": "prose/الفيلسوف المسلم رينيه جينو ، او، عبد الواحد يحى (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "أصالة الدواوين والنقود العربية لعبدالمتعال محمد الجبري P.d.f كتاب 170",
+   "author": "",
+   "type": "prose",
+   "bytes": 134998,
+   "path": "prose/أصالة الدواوين والنقود العربية لعبدالمتعال محمد الجبري P.d.f كتاب 170.txt",
+   "source_catalog": "https://archive.org/details/0180p.d.f170",
+   "title_source": "catalog"
+  },
+  {
+   "title": "لب اللباب فى شرح خلاصة الحساب",
+   "author": "",
+   "type": "prose",
+   "bytes": 132814,
+   "path": "prose/لب اللباب فى شرح خلاصة الحساب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "shewkh-alazhr-sal-2-ar PTIFF",
+   "author": "",
+   "type": "prose",
+   "bytes": 130558,
+   "path": "prose/shewkh-alazhr-sal-2-ar PTIFF.txt",
+   "source_catalog": "https://archive.org/details/128shewkh-alazhr-sal-2-ar_PTIFF",
+   "title_source": "catalog"
+  },
+  {
+   "title": "دور الحضارة العربية الإسلامية في الحضارة الأوروبية Z كتاب",
+   "author": "",
+   "type": "prose",
+   "bytes": 129558,
+   "path": "prose/دور الحضارة العربية الإسلامية في الحضارة الأوروبية Z كتاب.txt",
+   "source_catalog": "https://archive.org/details/0817ZPdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب شيوخ الأزهر 2",
+   "author": "",
+   "type": "prose",
+   "bytes": 128980,
+   "path": "prose/كتاب شيوخ الأزهر 2.txt",
+   "source_catalog": "https://archive.org/details/09942",
+   "title_source": "catalog"
+  },
+  {
+   "title": "‎⁨عمار مکان ( 1)⁩",
+   "author": "",
+   "type": "prose",
+   "bytes": 125258,
+   "path": "prose/‎⁨عمار مکان ( 1)⁩.txt",
+   "source_catalog": "https://archive.org/details/1_20230917_20230917_1459",
+   "title_source": "catalog"
+  },
+  {
+   "title": "فرويد حياته و تحليله النفسى",
+   "author": "",
+   "type": "prose",
+   "bytes": 124330,
+   "path": "prose/فرويد حياته و تحليله النفسى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "ات86ه7هغ8هف",
+   "author": "",
+   "type": "prose",
+   "bytes": 124326,
+   "path": "prose/ات86ه7هغ8هف.txt",
+   "source_catalog": "https://archive.org/details/0_20240224",
+   "title_source": "catalog"
+  },
+  {
+   "title": "فرويد حياته و تحليله النفسى",
+   "author": "",
+   "type": "prose",
+   "bytes": 123202,
+   "path": "prose/فرويد حياته و تحليله النفسى (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "ثلاث أطروحات في علم الحساب (مخطوطة)",
+   "author": "",
+   "type": "prose",
+   "bytes": 121372,
+   "path": "prose/ثلاث أطروحات في علم الحساب (مخطوطة).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "ترجمة شرح أفلاذيوس لكتاب فصول أبقراط - مترجم مجهول",
+   "author": "",
+   "type": "prose",
+   "bytes": 114344,
+   "path": "prose/ترجمة شرح أفلاذيوس لكتاب فصول أبقراط - مترجم مجهول.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Kitāb al-qawl al-mubdiʻ fī sharḥ al-Muqniʻ (1472)",
+   "author": "",
+   "type": "prose",
+   "bytes": 114041,
+   "path": "prose/Kitāb al-qawl al-mubdiʻ fī sharḥ al-Muqniʻ (1472).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجالس الطبري - أحمد بن موسى الطبري",
+   "author": "",
+   "type": "prose",
+   "bytes": 112844,
+   "path": "prose/مجالس الطبري - أحمد بن موسى الطبري.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "qadh-alfkr-alaqtsady-nam-ar PTIFF",
+   "author": "",
+   "type": "prose",
+   "bytes": 112541,
+   "path": "prose/qadh-alfkr-alaqtsady-nam-ar PTIFF.txt",
+   "source_catalog": "https://archive.org/details/115qadh-alfkr-alaqtsady-nam-ar_PTIFF",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب جالينوس في الأسماء الطبية - حبيش بن الحسن",
+   "author": "",
+   "type": "prose",
+   "bytes": 108609,
+   "path": "prose/كتاب جالينوس في الأسماء الطبية - حبيش بن الحسن.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب سياسة الصبيان وتدبيرهم - ابن الجزار",
+   "author": "",
+   "type": "prose",
+   "bytes": 107743,
+   "path": "prose/كتاب سياسة الصبيان وتدبيرهم - ابن الجزار.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة الهلال 5 9",
+   "author": "",
+   "type": "prose",
+   "bytes": 107487,
+   "path": "prose/مجلة الهلال 5 9.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "شاشة 1 لغز العقل الالكتروني محمود سالم",
+   "author": "",
+   "type": "prose",
+   "bytes": 106629,
+   "path": "prose/شاشة 1 لغز العقل الالكتروني محمود سالم.txt",
+   "source_catalog": "https://archive.org/details/1_20240619_20240619_0251",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مجلة افاق العلم العدد 15 لسنة 2007",
+   "author": "",
+   "type": "prose",
+   "bytes": 106332,
+   "path": "prose/مجلة افاق العلم العدد 15 لسنة 2007.txt",
+   "source_catalog": "https://archive.org/details/152007",
+   "title_source": "catalog"
+  },
+  {
+   "title": "التأهيل العلمى و المهنى لمراجع الحسابات الخارجى دراسة مقارنة بين المملكة العربية السعودية و الولايات المتحدة الأمريكية",
+   "author": "",
+   "type": "prose",
+   "bytes": 103115,
+   "path": "prose/التأهيل العلمى و المهنى لمراجع الحسابات الخارجى دراسة مقارنة بين المملكة العربية السعودية و الولايات المتحدة الأمريكية.txt",
+   "source_catalog": "https://archive.org/details/005_20241222",
+   "title_source": "catalog"
+  },
+  {
+   "title": "احدث الاقلام محفوظات بلدية الاسكندرية الاقتصاد فى الوق الالات",
+   "author": "",
+   "type": "prose",
+   "bytes": 102546,
+   "path": "prose/احدث الاقلام محفوظات بلدية الاسكندرية الاقتصاد فى الوق الالات.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "التربية فى امريكا ومقارنتها بالتربية عند الامم الاوربية",
+   "author": "",
+   "type": "prose",
+   "bytes": 98872,
+   "path": "prose/التربية فى امريكا ومقارنتها بالتربية عند الامم الاوربية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "علم الأصول الهندسية",
+   "author": "",
+   "type": "prose",
+   "bytes": 98719,
+   "path": "prose/علم الأصول الهندسية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كريا يوغا ٥ مجلدات",
+   "author": "",
+   "type": "prose",
+   "bytes": 97795,
+   "path": "prose/كريا يوغا ٥ مجلدات.txt",
+   "source_catalog": "https://archive.org/details/1_20240716_20240716_0755",
+   "title_source": "catalog"
+  },
+  {
+   "title": "من مؤلفات نصير الدين الطوسي - نصير الدين الطوسي",
+   "author": "",
+   "type": "prose",
+   "bytes": 97299,
+   "path": "prose/من مؤلفات نصير الدين الطوسي - نصير الدين الطوسي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "حقائق عن عبدالرحمن الجبرتي مستمدة من وثائق المحكمة الشرعية",
+   "author": "",
+   "type": "prose",
+   "bytes": 97205,
+   "path": "prose/حقائق عن عبدالرحمن الجبرتي مستمدة من وثائق المحكمة الشرعية.txt",
+   "source_catalog": "https://archive.org/details/0678009010000004",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مطالب السمو",
+   "author": "",
+   "type": "prose",
+   "bytes": 95658,
+   "path": "prose/مطالب السمو.txt",
+   "source_catalog": "https://archive.org/details/1129Pdf_20180720",
+   "title_source": "catalog"
+  },
+  {
+   "title": "Мунаббихат. منبّهات",
+   "author": "",
+   "type": "prose",
+   "bytes": 92957,
+   "path": "prose/Мунаббихат. منبّهات.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تعاليق علي ابن رضوان لفوائد في كتاب الفصول لأبقراط بتفسير جالينوس - علي ابن رضوان",
+   "author": "",
+   "type": "prose",
+   "bytes": 89649,
+   "path": "prose/تعاليق علي ابن رضوان لفوائد في كتاب الفصول لأبقراط بتفسير جالينوس - علي ابن رضوان.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "04 03 Eval",
+   "author": "Talbi Mohamed",
+   "type": "prose",
+   "bytes": 88998,
+   "path": "prose/04 03 Eval.txt",
+   "source_catalog": "https://archive.org/details/17-04-03-eval",
+   "title_source": "catalog"
+  },
+  {
+   "title": "صفرونيوس المسيح يسكن فينا بسبب محبته للخطاة",
+   "author": "",
+   "type": "prose",
+   "bytes": 88793,
+   "path": "prose/صفرونيوس المسيح يسكن فينا بسبب محبته للخطاة.txt",
+   "source_catalog": "https://archive.org/details/034_20191023",
+   "title_source": "catalog"
+  },
+  {
+   "title": "المدخل السريع الى ميكروسوفت اكسيل 2013",
+   "author": "",
+   "type": "prose",
+   "bytes": 87414,
+   "path": "prose/المدخل السريع الى ميكروسوفت اكسيل 2013.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مذكرة اسئلة رياضيات الصف السادس ترم اول اكثر من 2000 سؤال",
+   "author": "",
+   "type": "prose",
+   "bytes": 87081,
+   "path": "prose/مذكرة اسئلة رياضيات الصف السادس ترم اول اكثر من 2000 سؤال.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مراحعة رياضيات 1 اعدادي ترم 1",
+   "author": "",
+   "type": "prose",
+   "bytes": 84425,
+   "path": "prose/مراحعة رياضيات 1 اعدادي ترم 1.txt",
+   "source_catalog": "https://archive.org/details/1-1_20210302",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الرد على المجبرة القدري الثاني كتاب الرد على المجبرة القدري أجاب به ابنه المرتضى محمد - الهادي الى الحقق",
+   "author": "",
+   "type": "prose",
+   "bytes": 83487,
+   "path": "prose/كتاب الرد على المجبرة القدري الثاني كتاب الرد على المجبرة القدري أجاب به ابنه المرتضى محمد - الهادي الى الحقق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "قرار وزارى رقم 1952 شامل لحطة الدراسة بالمدرسة ال للبنات",
+   "author": "",
+   "type": "prose",
+   "bytes": 83349,
+   "path": "prose/قرار وزارى رقم 1952 شامل لحطة الدراسة بالمدرسة ال للبنات.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المرشد الرياضيات 1 ث ترم 2 ذاكرولي",
+   "author": "",
+   "type": "prose",
+   "bytes": 81427,
+   "path": "prose/المرشد الرياضيات 1 ث ترم 2 ذاكرولي.txt",
+   "source_catalog": "https://archive.org/details/1-2_20240203",
+   "title_source": "catalog"
+  },
+  {
+   "title": "العوامل المؤثرة على فعالية نظام المعلومات المحاسبى دراسة ميدانية د سمير رياض هلال",
+   "author": "",
+   "type": "prose",
+   "bytes": 80816,
+   "path": "prose/العوامل المؤثرة على فعالية نظام المعلومات المحاسبى دراسة ميدانية د سمير رياض هلال.txt",
+   "source_catalog": "https://archive.org/details/003_20240410",
+   "title_source": "catalog"
+  },
+  {
+   "title": "Glosses of al-Hifnī on the Yāsamīnīyya WDL3222",
+   "author": "",
+   "type": "prose",
+   "bytes": 79996,
+   "path": "prose/Glosses of al-Hifnī on the Yāsamīnīyya WDL3222.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "قانون عدد 36 لسنة 1994 مؤرخ في 24 فيفري 1994 يتعلق بالملكية الأدبية والفنية (كما تم تنقيحه",
+   "author": "",
+   "type": "prose",
+   "bytes": 79187,
+   "path": "prose/قانون عدد 36 لسنة 1994 مؤرخ في 24 فيفري 1994 يتعلق بالملكية الأدبية والفنية (كما تم تنقيحه.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "ذكريات شارلوك هولمز 02 لغز الطرد البريدي",
+   "author": "",
+   "type": "prose",
+   "bytes": 77759,
+   "path": "prose/ذكريات شارلوك هولمز 02 لغز الطرد البريدي.txt",
+   "source_catalog": "https://archive.org/details/02_20191121_20191121",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الدليل المختصر في كتابة البحث العلمي",
+   "author": "",
+   "type": "prose",
+   "bytes": 74159,
+   "path": "prose/كتاب الدليل المختصر في كتابة البحث العلمي.txt",
+   "source_catalog": "https://archive.org/details/00047pdf",
+   "title_source": "catalog"
+  },
+  {
+   "title": "زاد المسافر وقوت الحاضر - ابن الجزار",
+   "author": "",
+   "type": "prose",
+   "bytes": 73437,
+   "path": "prose/زاد المسافر وقوت الحاضر - ابن الجزار.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تفسير ما تضمنته كلمات خير البرية من غام̣د¶ أسرار الصناعة الطبية - أبو عبد ألله السنوسي",
+   "author": "",
+   "type": "prose",
+   "bytes": 73200,
+   "path": "prose/تفسير ما تضمنته كلمات خير البرية من غام̣د¶ أسرار الصناعة الطبية - أبو عبد ألله السنوسي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب جالينوس في فرق الطب - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 72802,
+   "path": "prose/كتاب جالينوس في فرق الطب - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "التنبؤ بأعداد الطلبة المقبولین فی جامعة إب للأعوام ( 2018 2022م) باستخدام نماذج",
+   "author": "",
+   "type": "prose",
+   "bytes": 70123,
+   "path": "prose/التنبؤ بأعداد الطلبة المقبولین فی جامعة إب للأعوام ( 2018 2022م) باستخدام نماذج.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب جالينوس في النبض - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 69375,
+   "path": "prose/كتاب جالينوس في النبض - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Commentary on the Gift of Arithmetic WDL2867",
+   "author": "",
+   "type": "prose",
+   "bytes": 69029,
+   "path": "prose/Commentary on the Gift of Arithmetic WDL2867.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الامير المغرور",
+   "author": "",
+   "type": "prose",
+   "bytes": 67495,
+   "path": "prose/الامير المغرور.txt",
+   "source_catalog": "https://archive.org/details/02_20220525_20220525",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الرد على المجبرة القدرية الأول كتاب الرد على المجبرة القدرية - الهادي الى الحقق يحيى",
+   "author": "",
+   "type": "prose",
+   "bytes": 64042,
+   "path": "prose/كتاب الرد على المجبرة القدرية الأول كتاب الرد على المجبرة القدرية - الهادي الى الحقق يحيى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "Commentary on The Little Sparkles on the Science of Calculation WDL4280",
+   "author": "",
+   "type": "prose",
+   "bytes": 63321,
+   "path": "prose/Commentary on The Little Sparkles on the Science of Calculation WDL4280.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الاستشرلق التراث الاسلامي المخطوط واهتمام المستشرقين به في جامعات هولندا كتاب",
+   "author": "",
+   "type": "prose",
+   "bytes": 63015,
+   "path": "prose/الاستشرلق التراث الاسلامي المخطوط واهتمام المستشرقين به في جامعات هولندا كتاب.txt",
+   "source_catalog": "https://archive.org/details/0367Pdf_20180403",
+   "title_source": "catalog"
+  },
+  {
+   "title": "شاشة 1 مغامرة الجوهرة الزرقاء أرثر كونان دويل",
+   "author": "",
+   "type": "prose",
+   "bytes": 61356,
+   "path": "prose/شاشة 1 مغامرة الجوهرة الزرقاء أرثر كونان دويل.txt",
+   "source_catalog": "https://archive.org/details/1_20240726_20240726_0529",
+   "title_source": "catalog"
+  },
+  {
+   "title": "س 004 تطوير مسئولية مراقب الحسابات للوفاء باحتياجات شركات الاستثمار و البنوك الإسلامية د كوثر عبد الفتاح الأبجى",
+   "author": "",
+   "type": "prose",
+   "bytes": 60836,
+   "path": "prose/س 004 تطوير مسئولية مراقب الحسابات للوفاء باحتياجات شركات الاستثمار و البنوك الإسلامية د كوثر عبد الفتاح الأبجى.txt",
+   "source_catalog": "https://archive.org/details/004_20241223",
+   "title_source": "catalog"
+  },
+  {
+   "title": "أسعار السلع وتأثير الدولار الأمركي نيكوس كافاليس 1183",
+   "author": "",
+   "type": "prose",
+   "bytes": 59900,
+   "path": "prose/أسعار السلع وتأثير الدولار الأمركي نيكوس كافاليس 1183.txt",
+   "source_catalog": "https://archive.org/details/0608pdf1183",
+   "title_source": "catalog"
+  },
+  {
+   "title": "علم الرجال وأهميته",
+   "author": "",
+   "type": "prose",
+   "bytes": 58690,
+   "path": "prose/علم الرجال وأهميته.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة النحلة (1878) - ملونة عالية الجودة",
+   "author": "مجلة النحلة",
+   "type": "prose",
+   "bytes": 57908,
+   "path": "prose/مجلة النحلة (1878) - ملونة عالية الجودة.txt",
+   "source_catalog": "https://archive.org/details/1878-2-07",
+   "title_source": "catalog"
+  },
+  {
+   "title": "تحفة الأحباب في علم الحساب خ",
+   "author": "",
+   "type": "prose",
+   "bytes": 57422,
+   "path": "prose/تحفة الأحباب في علم الحساب خ.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "استدامة الدين الخارجي اختبار للحالة المصرية محمود محمد رضا فتح الله 1078",
+   "author": "",
+   "type": "prose",
+   "bytes": 56883,
+   "path": "prose/استدامة الدين الخارجي اختبار للحالة المصرية محمود محمد رضا فتح الله 1078.txt",
+   "source_catalog": "https://archive.org/details/0553pdf1078",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الطريق الى 100 رياضيات السادس التطبيقي",
+   "author": "",
+   "type": "prose",
+   "bytes": 56089,
+   "path": "prose/الطريق الى 100 رياضيات السادس التطبيقي.txt",
+   "source_catalog": "https://archive.org/details/10010_201704",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جريدة الأستاذ 30",
+   "author": "",
+   "type": "prose",
+   "bytes": 55325,
+   "path": "prose/جريدة الأستاذ 30.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "جريدة الأستاذ 30",
+   "author": "عبد الله النديم",
+   "type": "prose",
+   "bytes": 55289,
+   "path": "prose/جريدة الأستاذ 30 (2).txt",
+   "source_catalog": "https://archive.org/details/AlostathNewspaper_30",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مراجعة تربية وطنية 1 ث ترم 2",
+   "author": "",
+   "type": "prose",
+   "bytes": 53856,
+   "path": "prose/مراجعة تربية وطنية 1 ث ترم 2.txt",
+   "source_catalog": "https://archive.org/details/1-2_20220407_20220407_2302",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الاستشرلق موقف المستشرقين في القراءات القرآنية كتاب",
+   "author": "",
+   "type": "prose",
+   "bytes": 52884,
+   "path": "prose/الاستشرلق موقف المستشرقين في القراءات القرآنية كتاب.txt",
+   "source_catalog": "https://archive.org/details/0483Pdf_20180403",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب تقدمة المعرفة لأبقراط - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 51191,
+   "path": "prose/كتاب تقدمة المعرفة لأبقراط - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مجلة روضة المعارف ط بيروت (1908-1909)",
+   "author": "مجلة روضة المعارف",
+   "type": "prose",
+   "bytes": 50002,
+   "path": "prose/مجلة روضة المعارف ط بيروت (1908-1909).txt",
+   "source_catalog": "https://archive.org/details/0007-rabi-al-awwal-rabi-al-thani-1327-ah",
+   "title_source": "catalog"
+  },
+  {
+   "title": "منتقى من حديث ابن مخلد وغيره رواية ابن طبرزد منتقى من حديث ابن مخلد وغيره رواية ابن طبرزد - ابن طبرزد",
+   "author": "",
+   "type": "prose",
+   "bytes": 49018,
+   "path": "prose/منتقى من حديث ابن مخلد وغيره رواية ابن طبرزد منتقى من حديث ابن مخلد وغيره رواية ابن طبرزد - ابن طبرزد.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب الأرقام العربية وما آلت إليه عبد الفتاح محمد حبيب",
+   "author": "",
+   "type": "prose",
+   "bytes": 48956,
+   "path": "prose/كتاب الأرقام العربية وما آلت إليه عبد الفتاح محمد حبيب.txt",
+   "source_catalog": "https://archive.org/details/0661pdf_201912",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب الأرقام العربية",
+   "author": "",
+   "type": "prose",
+   "bytes": 48355,
+   "path": "prose/كتاب الأرقام العربية.txt",
+   "source_catalog": "https://archive.org/details/0660pdf_201912",
+   "title_source": "catalog"
+  },
+  {
+   "title": "Adaeq Ul Fusool O Jawaher Ul Aqool",
+   "author": "Abi_al_hussain",
+   "type": "prose",
+   "bytes": 46279,
+   "path": "prose/Adaeq Ul Fusool O Jawaher Ul Aqool.txt",
+   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323670",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب اتحاد المجامع اللغوية العلمية العربية في خمس عشرة سنة",
+   "author": "",
+   "type": "prose",
+   "bytes": 45299,
+   "path": "prose/كتاب اتحاد المجامع اللغوية العلمية العربية في خمس عشرة سنة.txt",
+   "source_catalog": "https://archive.org/details/0514pdf_201912",
+   "title_source": "catalog"
+  },
+  {
+   "title": "شاشة 1 ابدأ ب لماذا",
+   "author": "",
+   "type": "prose",
+   "bytes": 44531,
+   "path": "prose/شاشة 1 ابدأ ب لماذا.txt",
+   "source_catalog": "https://archive.org/details/1_20231129_20231129_0613",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب اتحاد المجامع اللغوية العربية في خمس عشرة سنة",
+   "author": "",
+   "type": "prose",
+   "bytes": 43556,
+   "path": "prose/كتاب اتحاد المجامع اللغوية العربية في خمس عشرة سنة.txt",
+   "source_catalog": "https://archive.org/details/0513pdf_201912",
+   "title_source": "catalog"
+  },
+  {
+   "title": "دور فرنسا في الإصلاحات العثمانية خلال عهد سليم الثالث 1789 1807",
+   "author": "كمال حسنه",
+   "type": "prose",
+   "bytes": 42306,
+   "path": "prose/دور فرنسا في الإصلاحات العثمانية خلال عهد سليم الثالث 1789 1807.txt",
+   "source_catalog": "https://archive.org/details/1789-1807",
+   "title_source": "catalog"
+  },
+  {
+   "title": "اللمع اليسيرة في علم الحساب (مخطوطة) - ابن الهائم",
+   "author": "",
+   "type": "prose",
+   "bytes": 40791,
+   "path": "prose/اللمع اليسيرة في علم الحساب (مخطوطة) - ابن الهائم.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "جواب مسائل الحسين بن عبد الله الطبري - الهادي الى الحقق يحيى",
+   "author": "",
+   "type": "prose",
+   "bytes": 40337,
+   "path": "prose/جواب مسائل الحسين بن عبد الله الطبري - الهادي الى الحقق يحيى.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "منتخب الطبراني لابنه منتخب الطبراني لابنه - الطبراني",
+   "author": "",
+   "type": "prose",
+   "bytes": 38049,
+   "path": "prose/منتخب الطبراني لابنه منتخب الطبراني لابنه - الطبراني.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "اللمعة الماردينية في شرح الياسمينية",
+   "author": "",
+   "type": "prose",
+   "bytes": 36683,
+   "path": "prose/اللمعة الماردينية في شرح الياسمينية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "نص خطاب الرئيس المصري محمد أنور السادات ليوم الثلاثاء 16 أكتوبر 1973",
+   "author": "",
+   "type": "prose",
+   "bytes": 36004,
+   "path": "prose/نص خطاب الرئيس المصري محمد أنور السادات ليوم الثلاثاء 16 أكتوبر 1973.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب أبقراط في طبيعة الانسان - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 35472,
+   "path": "prose/كتاب أبقراط في طبيعة الانسان - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب جالينوس في الأسباب الماكسة - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 34834,
+   "path": "prose/كتاب جالينوس في الأسباب الماكسة - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب 0427 الطالبة المثالية والهمة العالية",
+   "author": "",
+   "type": "prose",
+   "bytes": 31374,
+   "path": "prose/كتاب 0427 الطالبة المثالية والهمة العالية.txt",
+   "source_catalog": "https://archive.org/details/0427Pdf_201808",
+   "title_source": "catalog"
+  },
+  {
+   "title": "الرد على المجبرة - القاسم الرسي",
+   "author": "",
+   "type": "prose",
+   "bytes": 31345,
+   "path": "prose/الرد على المجبرة - القاسم الرسي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب أبقراط في حبل على هبل - هنين بن اسحاق",
+   "author": "",
+   "type": "prose",
+   "bytes": 29833,
+   "path": "prose/كتاب أبقراط في حبل على هبل - هنين بن اسحاق.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "متن السخاوية في علم الحساب خ",
+   "author": "",
+   "type": "prose",
+   "bytes": 27788,
+   "path": "prose/متن السخاوية في علم الحساب خ.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تربية وطنية 1 ثانوي ترم 1 مذكرة 2 ذاكرولي",
+   "author": "",
+   "type": "prose",
+   "bytes": 26175,
+   "path": "prose/تربية وطنية 1 ثانوي ترم 1 مذكرة 2 ذاكرولي.txt",
+   "source_catalog": "https://archive.org/details/1-1-2_20221014",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مذكرة تربية وطنية اولى ثانوي ترم اول مدارس جيل 2000",
+   "author": "",
+   "type": "prose",
+   "bytes": 25773,
+   "path": "prose/مذكرة تربية وطنية اولى ثانوي ترم اول مدارس جيل 2000.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "السماع السماع لأبي عبد الرحمن السلمي السماع - السلمي",
+   "author": "",
+   "type": "prose",
+   "bytes": 25741,
+   "path": "prose/السماع السماع لأبي عبد الرحمن السلمي السماع - السلمي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب أبلونيوس في المخروطات - ثابت ابن قرة",
+   "author": "",
+   "type": "prose",
+   "bytes": 25115,
+   "path": "prose/كتاب أبلونيوس في المخروطات - ثابت ابن قرة.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب أبقراط المعروف بقاطيطريون أي حانوت ال¶ طبيب - حبيش بن الحسن",
+   "author": "",
+   "type": "prose",
+   "bytes": 25020,
+   "path": "prose/كتاب أبقراط المعروف بقاطيطريون أي حانوت ال¶ طبيب - حبيش بن الحسن.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "كتاب صيغة مصورة اطفال مكتبه الاسكندريه",
+   "author": "",
+   "type": "prose",
+   "bytes": 24887,
+   "path": "prose/كتاب صيغة مصورة اطفال مكتبه الاسكندريه.txt",
+   "source_catalog": "https://archive.org/details/0310..",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مكتبة الاسكندرية",
+   "author": "dccdds",
+   "type": "prose",
+   "bytes": 24824,
+   "path": "prose/مكتبة الاسكندرية.txt",
+   "source_catalog": "https://archive.org/details/alkamela2000_gmail_20130820_1214",
+   "title_source": "catalog"
+  },
+  {
+   "title": "مكتبة الاسكندرية",
+   "author": "",
+   "type": "prose",
+   "bytes": 24661,
+   "path": "prose/مكتبة الاسكندرية (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "من مؤلفات أبو لفداء - أبو لفداء",
+   "author": "",
+   "type": "prose",
+   "bytes": 24627,
+   "path": "prose/من مؤلفات أبو لفداء - أبو لفداء.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "sec W 6nya Q A",
+   "author": "",
+   "type": "prose",
+   "bytes": 21439,
+   "path": "prose/sec W 6nya Q A.txt",
+   "source_catalog": "https://archive.org/details/1secW6nyaQA",
+   "title_source": "catalog"
+  },
+  {
+   "title": "طب النبي للمستغفري طب النبي للمستغفري - المستغفري",
+   "author": "",
+   "type": "prose",
+   "bytes": 20640,
+   "path": "prose/طب النبي للمستغفري طب النبي للمستغفري - المستغفري.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "فهرس",
+   "author": "",
+   "type": "prose",
+   "bytes": 20469,
+   "path": "prose/فهرس.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "ابتدائي",
+   "author": "",
+   "type": "prose",
+   "bytes": 19861,
+   "path": "prose/ابتدائي.txt",
+   "source_catalog": "https://archive.org/details/136_20240816",
+   "title_source": "catalog"
+  },
+  {
+   "title": "توقعات عن سنة خروج المهدي محمد بن عبد الله عليه السلام",
+   "author": "وائل عياش العراقي",
+   "type": "prose",
+   "bytes": 18850,
+   "path": "prose/توقعات عن سنة خروج المهدي محمد بن عبد الله عليه السلام.txt",
+   "source_catalog": "https://archive.org/details/096315472",
+   "title_source": "catalog"
+  },
+  {
+   "title": "كتاب فلوطارخس في الأراء الطبيعية اللتي¶ تقول بها الحكماء - قسطا بن لوقا",
+   "author": "",
+   "type": "prose",
+   "bytes": 18370,
+   "path": "prose/كتاب فلوطارخس في الأراء الطبيعية اللتي¶ تقول بها الحكماء - قسطا بن لوقا.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الحمية الاسلامية في الانتصار المذهب ابن تيمية - جمال الدين السرمري",
+   "author": "",
+   "type": "prose",
+   "bytes": 17590,
+   "path": "prose/الحمية الاسلامية في الانتصار المذهب ابن تيمية - جمال الدين السرمري.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مسائل فرقليس في الأشياء الطبيعية - اسحاق بن حنين",
+   "author": "",
+   "type": "prose",
+   "bytes": 17325,
+   "path": "prose/مسائل فرقليس في الأشياء الطبيعية - اسحاق بن حنين.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "جواب مسألة لرجلين من أهل طبرستان - القاسم الرسي",
+   "author": "",
+   "type": "prose",
+   "bytes": 16089,
+   "path": "prose/جواب مسألة لرجلين من أهل طبرستان - القاسم الرسي.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "مقدمة عن سفري أخبار الايام الأول والثاني",
+   "author": "",
+   "type": "prose",
+   "bytes": 15307,
+   "path": "prose/مقدمة عن سفري أخبار الايام الأول والثاني.txt",
+   "source_catalog": "https://archive.org/details/17_20191108",
+   "title_source": "catalog"
+  },
+  {
+   "title": "القواعد الحسابية في تحويلات الأكياس الرومية إلى الأكياس المصرية",
+   "author": "",
+   "type": "prose",
+   "bytes": 13085,
+   "path": "prose/القواعد الحسابية في تحويلات الأكياس الرومية إلى الأكياس المصرية.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "القواعد الحسابية في تحويلات الأكياس الرومية إلى الأكياس المصرية",
+   "author": "",
+   "type": "prose",
+   "bytes": 13070,
+   "path": "prose/القواعد الحسابية في تحويلات الأكياس الرومية إلى الأكياس المصرية (2).txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "الخوارزمي - مفاتيح العلوم",
+   "author": "",
+   "type": "prose",
+   "bytes": 12712,
+   "path": "prose/الخوارزمي - مفاتيح العلوم.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "تاريخ هاشم بن مرثد الطبراني عن يحيى بن معين تاريخ هاشم بن مرثد الطبراني عن يحيى بن معين تا - هاشم بن مرثد الطب",
+   "author": "",
+   "type": "prose",
+   "bytes": 11691,
+   "path": "prose/تاريخ هاشم بن مرثد الطبراني عن يحيى بن معين تاريخ هاشم بن مرثد الطبراني عن يحيى بن معين تا - هاشم بن مرثد الطب.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  },
+  {
+   "title": "المساحة بين المنحنيات 1 6",
+   "author": "",
+   "type": "prose",
+   "bytes": 8947,
+   "path": "prose/المساحة بين المنحنيات 1 6.txt",
+   "source_catalog": "https://archive.org/details/1-6_20250403",
+   "title_source": "catalog"
+  },
+  {
+   "title": "جزء في الذب عن الطبراني للضياء جزء في الذب عن الإمام الطبراني جزء في الذب عن الإمام الطبرا - ضياء الدين المقدس",
+   "author": "",
+   "type": "prose",
+   "bytes": 7790,
+   "path": "prose/جزء في الذب عن الطبراني للضياء جزء في الذب عن الإمام الطبراني جزء في الذب عن الإمام الطبرا - ضياء الدين المقدس.txt",
+   "source_catalog": "",
+   "title_source": "filename"
+  }
+ ],
+ "count": 561,
+ "bytes": 209297608,
+ "types": {
+  "dictionary": 1,
+  "letters": 9,
+  "poetry": 222,
+  "prose": 329
+ },
+ "generated": "2026-12-08",
+ "source": "مكتبة أبو — filebin (مصدر خارجي غير موثوق، تم التحقق من sha256 لكل أرشيف)"
+}
