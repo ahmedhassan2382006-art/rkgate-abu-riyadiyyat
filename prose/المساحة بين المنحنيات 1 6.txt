@@ -1,0 +1,258 @@
+ظ 0 سس Jalhobakirc‏ 1 
+
+
+ف رح ا اتقات التكامل المحدوه 
+
+
+(6+1) المساحة بين المنحنيات 
+
+
+الرياضيات...... أسلوب حياة 
+مُهمتنا:. اكساب الطالب المعرفة والمهارة 
+ملازمنا: مختصرة - مفيدة - وشاملة 
+
+
+مع دعاني لكم بالتوفيق والنجاح الباهر 
+
+
+TAFT‏ : تطبيقات التكامل المحدود رياضيات الصف 12 المتقدم الفصل الدر ا الثالث 
+
+
+Page |1‏ 
+الوحدة السّادسة ب تطبيقات التكامل المحدود ıApplications:of the Definite Integral‏ 
+30 ساس رین المتحتيات AREA BETWEEN CURVES‏ 
+
+
+37 
+
+
+(C;s f(c;)) ey 
+/ 1 x = قم - قوع )م‎ 
+۳ EAL : Jal 
+
+
+hi = f(c) - 60م‎ 
+هه‎ 2-0 
+(gC), (ن©‎ — ` 2 (f(c; ) ce) X= 103 
+ع2‎ > 4 
+
+
+١١ 5x 
+((رع)ع بن‎ 
+
+
+x = («)ر‎ 
+
+
+مل بمعلومية ر المساحة بين النشجنكات كتكاتكا ب 2ههة بز 
+(«)9 < («)۴ لكل ر بالفترة [4 ,ء] EE Eg‏ 
+g(c;)] Ay‏ - (رع) ضارا A= lim Zi1lf (Ci) - g(C;)] Ax A= lim‏ 
+يسار - یمین تحت - فوق 
+dx - J (FO) - g00)) dy‏ )0( = 1700100 = 
+
+Top — Bottom Right — Left 
+
+بمعلواملئة 7152 (كتغافلاواخحد أو أكثر) 
+
+س1) جد مساحة المنطقة المحدودة ب 2+ ×= ر ومحور × . والمستقيمان 0 2 و x×=4‏ ؟ 
+? 4 ح- # x ¬ axis , and the lines X= 0 , and‏ , 2 +ع Find the area bounded by the graphs of y=‏ 
+
+
+OA‏ ”© شه هس N‏ اد 
+
+
+5 
+
+
+س2) جد مساحة المنطقة المحدودة ب ×" ]ئ f )x(=‏ 7و و0 -:(0) وف 0 = × و x=‏ ؟ 
+
+
+Find the area bounded by the curves of f(x) = sinx , g(x) = cosx> , xX=0 , and x= 9 
+yA 
+
+
+yJ =cOSxX y= sin xX 
+
+
+ملزمة الوحدة السادسة: تطبيقات التكامل المحدود رياضيات الصف 12 المتقدم الفصل الدراسي الثالث إعداد: الشوبكي 1.601أ21510521ل 
+
+
+Page ]2 
+
+
+س3) إذا علمت أن المساحة بين 2 = 0)/ و ×ه = ر كانت تساوي 4.5 وحدة مساحة مربّعة. فما قيمة 6 حيث ۾ موجبة؟ 
+If the area between f(x) = x7 and y = ax is 4.5 units squared, what is the value of a where a is positive?‏ 
+
+
+بمعلومية ر (كتكامل واحد أو أكثر) 
+س1) جد مساحة المنطقة المحدودة ب x‏ = بور ومحور ,رز › والمستقيمان 1 = ر و 3=رy؟‏ 
+? 3 جنل Find the area.bounded, by_the graphs of y = VX , y ¬ axis , and the lines, yJ, = 1, ,and‏ 
+
+
+س2) جد مساحة المنطقة المحدودة بالمنحنيين 2ر 1 = و 1- 2ر =x×؟‏ 
+Findrthe,areabounded(by the curves x = 1—y and x=y—-1 ?‏ 
+
+
+س3) جد مساحة المنطقة المحدودة بالمنحنيين 3177-2 =× و 272-4 = ×؟ 
+? 4 - 2برو2 جد andj‏ ر 2 - Find the area bounded by the curves Xx = 3y‏ 
+
+
+ملزمة الوحدة السادسة: تطبيقات التكامل المحدود رياضيات الصف 12 المتقدم الفصل الدراسي الثالث إعداد: الشوبكي 1.6017أ21510621ل 
+
+
+ع 3 ]| Page‏ 
+بمعلومية × و1 
+س1) جد مساحة المنطقة المحذودة ب 2× = ر yJy=0 «< Jy=2-xX ٠‏ بمعلومية × و ر ؟ 
+
+
+Find the area bounded by the curves of فدح بر‎ , yJ =2 —x,,,and_y = 0 given عد‎ and 7 ? 
+
+
+س2) لأجل 7× - × = ر › و ×۸ = ر كما هو مبيّن بالشكل. جد قيمة ۸ بحيث تكون 42 = ,4 ؟ 
+y y‏ 
+? يك = x2 and y = kx as shown, find k such that A,‏ دير = For Jy‏ 
+
+
+1 
+
+1 
+
+1 32 
+¬ <71 
+
+
+0751 — Kk) 1 
+
+
+ملزمة الوحدة السادسة: تطبيقات التكامل المحدود رياضيات الصف 12 المتقدم الفصل الدراسي الثالث إعداد: الشوبكي 1.6010أ21510521ل 
+
+
+Page |4 
+
+
+يتحذث عن نسبة الطاقة المفقودة أثناء الاضطدام. والمثال يتكلم عن الاصطدام بين مضرَب التنس والكرة وأن الطاقة المفقودة 
+تتناسب مع المساحة تحت المنحنى ()/ = رر › حيث (2)./ القوّة أثناء انكماش الكرةء و ()./ القوّة أثناء تمذد الكرة» حيث 
+x > 2‏ > 0 (المسافة). 
+
+
+In collisions between a tennis racket and ball, Let x represent how far the ball is compressed, where 
+0 S#skoimkithen, the energy transferred is proBort?önaltêîthe area under the curve y 360023 
+Supposerthatfa(4) is the force during compréssiohnzof the ball and f(x) is the forcedüring 
+expansion of the ball. The percentage of energy lost in the collision is then given by: 
+
+
+تعطى نسبة الطاقة المفقودة أثناء الاصطدام ب: | fe(%)]‏ - مما لا ول 
+2-2-2-3 | 100 
+f(x) dx‏ ول 
+
+
+مثال) استخدم قاعدة نقطة المنتصف لتقدير نسبة الطاقة التي احتفظت بها كرة البيسبول؟ 
+Use The Midpoint Rul€ to estimate the proportion of energy retained by tie baseball; 2‏ 
+
+
+مسائل متنوّعة 
+
+
+8 su  . MA |: مك اوراس اسوك 7 4 1 عما>‎ 
+]0,3[ على الفترة‎ f(x) = ×2 ك 74 احسب القيمه المتوسّطة ل‎ Da f) d× هي‎ f)»( س1) القيمة المتوسنطة لدالة‎ 
+ر تساوي المساحة تحت 4 = ر وفوق ()/ = بر ؟‎ = f )×( وبيّن أن المساحة فوق 4 د ر وتحت‎ 
+The average value of a function f(x) on the interval [a, b] is A = 1) dx . Compute the average value of f(x) = x 
+on [0, 3]رand,show‎ that the area above y = A and below yı =f (x) equals the area below y = A and above: 3f (x) n? 
+
+
+ملزمة الوحدة السادسة: تطبيقات التكامل المحدود رياضيات الصف 12 المتقدم الفصل الدراسي الثالث إعداد: الشوبكي 1.6017أ2150621ل 
+
+
+Page |5 
+
+
+Find the area between the Curves on the given interval? الأسئلة من (2-3) جد المساحة بين المنحنيان على الفترة المعطاة؟‎ 
+
+
+2 5 0 ,2+ شير د نر y=cosx,‏ )2 
+
+
+الأسئلة امن (4-8) اراستم وأوجد:مساحة: المنطقة:التي تحدّدها تقاطعات المنحنيات؟ 
+Sketch andfindcthélarêa detérmineéed’by the intersections of the curves?‏ 
+2ر7 د بر , 1- تيرد بر )4 
+
+
+ابر , وميه دير (6 
+
+
+إعداد: الشوبكي مرمه.أكاحةطهط5احل 
+
+
+2 
+ا =7 دكار 7 
+
+
+8) ناي رو | وش إن طاو‎ | OSX S2r 
+
+
+الأسئلة من (9-16) ارسم وأوجد مساحة المنطقة المحدودة بالمنحنيات المعطاةء اختر متغيّر التكامل بحيث تتم كتابة المساحة كتكامل 
+احد» تحقق من اجابتك باستخدام صيغة هندسية أساسية للمساحة؟ 
+Sketch and find the area of the region bounded by the given curves. Choose the variable of integration so that the‏ 
+arêa is Written’as a single integral. Verify your answers with a basic geometric area formula?‏ 
+
+
+إغداد: الشوبكي مرمه.أكاحطهط5احل 
+
+
+7 2-4 , 2-1 والمستقيمان ,×4= 2ر (14 
+
+
+إعداك: الشوبكي مرمه.أكاحةطهط5احل 
+
+
+In , A2 , and A3 identify the area given by each integra1? حذد المساحة المعطاة بكل تكامل؟‎ Aş ,A2,A1 بدلالة‎ (17 
+
+
+4 
+3 a) (2x - x2) dx b) J(4 - x2) dx 
+0 17” )2 (4 (7-2) ره‎ 
+
+
+Give an integral equal to each area? أغط تام مساوياً لكل مساحة؟‎ (1 8 
+
+
+ملزمة الوحدة السادسة: تطبيقات التكامل المحدود رياضيات الصف 12 المتقدم الفصل الدراسي الثالث إعداد: الشوبكي 1.6017أ21510621ل 
+
+
+Page |9 
+
+
+19( المنطقة المحدودة ب ادا = ر 1 فير = بو x‏ (2× - +" 4)2 
+0 
+
+B) J - x2) dx 
+
+6 J - x2) dx 
+
+D) 2 J - x) dx 
+
+
+0) إذا كانت مساحة المنطقة المظللة تحت المنحنى 4(2 - ×) = ر تساو 
+
+
+1) أي من التكاملات التالية تمثل المساحة المظللة؟ 
+
+
+1 7 2 3 
+حك ول‎ dx + as dx 
+
+
+مهارات عليا 
+2) الشكل يمثل بيان الدالة 1 - *ع = ر وخط المماس 14 عند النقطة (1 - 2,62) 
+
+
+أوجد مساحة المنطقة المظللة ۸ المحدودة ب 1 ”م = نر ء محور × ء وخط المماس 14 ؟ 
+
+
+Find théafreacofrtegionRFWwhich/is bouided-by the graph of y = e* - 1 , x-axis and 
+the line M tangent to the graph at (2,e — 1) ? 
+
+
+ملزمة الوحدة السادسة: تطبيقات التكامل المحدود رياضيات الصف 12 المتقدم الفصل الدراسي الثالث إعداد: الشوبكي 0ء.)3طه۸ءاةل 
+
+
